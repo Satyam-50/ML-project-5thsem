@@ -1,0 +1,16 @@
+[server]
+maxUploadSize = 1024
+
+[theme.light]
+primaryColor = "#1D70F5"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EEF3F8"
+textColor = "#142033"
+font = "sans serif"
+
+[theme.dark]
+primaryColor = "#67A5FF"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#121D2E"
+textColor = "#E6EDF7"
+font = "sans serif"

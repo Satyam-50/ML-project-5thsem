@@ -1,0 +1,19 @@
+{
+  "temperature": 1.7730944400627862,
+  "platt_slope": 0.6019422078525392,
+  "platt_size_effect": 5.483351894545531,
+  "platt_intercept": -2.8453022821440213,
+  "seed": 1503,
+  "target": 0.05,
+  "panel": "supplied validation and official test cohorts",
+  "tuning": 20,
+  "calibration": 80,
+  "test": 999,
+  "repeats": 1000,
+  "edges": [
+    0.1,
+    0.3
+  ],
+  "excluded": 1,
+  "support": "positive cases with background"
+}

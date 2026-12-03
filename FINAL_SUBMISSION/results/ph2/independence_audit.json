@@ -1,0 +1,16 @@
+{
+  "evaluation_dataset": "PH2",
+  "model_training_dataset": "ISIC 2018 Task 1 official training split",
+  "training_archive": "D:\\cs1503-data\\isic_training_audit\\ISIC2018_Task1-2_Training_Input.zip",
+  "training_image_count": 2594,
+  "ph2_image_count": 200,
+  "isic_evaluation_image_count": 1100,
+  "ph2_exact_decoded_duplicates_in_training": 0,
+  "ph2_exact_decoded_duplicates_in_isic_evaluation": 0,
+  "ph2_with_training_phash_hamming_le_2": 0,
+  "ph2_with_training_phash_hamming_le_4": 0,
+  "ph2_with_isic_evaluation_phash_hamming_le_2": 0,
+  "ph2_with_isic_evaluation_phash_hamming_le_4": 0,
+  "method": "64-bit grayscale pHash after 32x32 area resize; Hamming thresholds reported as screening, not proof",
+  "interpretation": "The original PH2 cohort is distinct from the model's stated ISIC 2018 training cohort. Exact decoded-pixel and perceptual-hash screening results are listed per PH2 case; near-hash candidates require visual review and are not automatically called duplicates."
+}

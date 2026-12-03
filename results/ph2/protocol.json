@@ -1,0 +1,19 @@
+{
+  "temperature": 1.818596234892019,
+  "platt_slope": 0.628895811423254,
+  "platt_size_effect": 5.411382990770006,
+  "platt_intercept": -3.4083796239764084,
+  "seed": 1503,
+  "target": 0.05,
+  "panel": "seeded case-level holdout",
+  "tuning": 30,
+  "calibration": 120,
+  "test": 50,
+  "repeats": 1000,
+  "edges": [
+    0.1,
+    0.3
+  ],
+  "excluded": 0,
+  "support": "positive cases with background"
+}

@@ -1,0 +1,404 @@
+\documentclass[conference]{IEEEtran}
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{cite}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\Risk}{\mathcal{L}}
+\newcommand{\calD}{\mathcal{D}}
+\newcommand{\1}{\mathbb{1}}
+
+\title{Post-hoc Risk Control for Lesion Segmentation:\\
+Size-Stratified and Cross-Institution Evaluation}
+
+\author{\IEEEauthorblockN{Author details not provided}
+\IEEEauthorblockA{Institution and contact details were not supplied in the project materials}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Fixed-threshold lesion segmenters can miss clinically important foreground, while a marginal risk guarantee may conceal poor performance on small lesions. We audit post-hoc conformal risk control (CRC) on frozen models, without retraining, using ISIC 2018, PH\textsuperscript{2}, and BraTS 2020. A finite nested threshold family controls the expected per-case fraction of missed lesion area; prediction-time size-proxy strata permit a separate calibration threshold in each group. We prove the marginal and within-stratum guarantees under exchangeability, and compare six prespecified operating rules over 1,000 overlapping calibration/evaluation resplits. At target risk $\alpha=0.05$, mean missed area for Global CRC / Size-wise CRC was 4.91/4.69\% on ISIC, 4.20/3.19\% on PH\textsuperscript{2}, and 2.41/0.00\% (whole tumour) and 2.58/0.00\% (tumour core) on BraTS. The latter zeroes used full-mask fallbacks and incurred 100\% extra-background fraction; they are not efficient segmentations. A named-institution cross-cohort experiment compares Vienna-attributed ISIC with PH\textsuperscript{2}; estimated-weight results are explicitly exploratory. The results are empirical, not a substitute for the assumptions behind CRC guarantees.
+\end{abstract}
+
+\begin{IEEEkeywords}
+conformal risk control, medical image segmentation, lesion segmentation, exchangeability, domain shift
+\end{IEEEkeywords}
+
+\section{Introduction}
+Segmentation systems return a score map, but an operational question is often how much annotated lesion area a thresholded mask may miss. For a frozen predictor, CRC chooses a post-hoc threshold from held-out labelled calibration cases to control an expected bounded loss without retraining \cite{angelopoulos2024crc,bates2021rcps,angelopoulos2023gentle}. A global guarantee is marginal over cases and can hide subgroup failures. This motivates auditing size-stratified risk and the cost in extra predicted background.
+
+The method itself is not new. CRC and risk-controlling prediction sets already cover general bounded monotone losses, including segmentation \cite{angelopoulos2024crc,bates2021rcps}. More directly, the 2025 arXiv preprint by Tan \emph{et al.} studies conformal lesion segmentation on 3-D datasets \cite{tan2025cls}. Recent 2026 preprints study macro-Mondrian CRC for semantic segmentation, per-organ recall control under clinical shift, and site-conditional federated CRC on multi-institutional brain-tumour data \cite{combes2026macro,adhikary2026organ,shahid2026site}. These works make clear that neither groupwise nor site-aware CRC is a novel claim here. Our contribution is limited to a reproducible comparative audit of finite-sample behavior, size proxies, segmentation-area cost, and a two-institution cross-cohort setting using existing frozen models; the smaller cohort and exploratory weighting are not comparable to their larger or method-focused studies.
+
+Our questions are: (i) how do six post-hoc operating rules compare on independent image cohorts and an MRI cohort; (ii) what happens in prediction-time size strata when calibration counts are small; and (iii) how do ordinary and estimated-weight procedures behave when transferring between two named institutions? We distinguish theorem-backed expectations from finite-test and repeated-split observations throughout.
+
+\section{Methods}
+\subsection{Nested masks and loss}
+For image $X_i$, let $p_i(x)\in[0,1]$ be the frozen model score at pixel or voxel $x$. On the finite grid $\mathcal{T}=\{0,0.005,\ldots,1\}$, define the nested mask
+\[
+ C_i(t)=\{x:p_i(x)\ge t\},\qquad t\in\mathcal{T}.
+\]
+The per-case missed-lesion loss is
+\[
+ \Risk_i(t)=1-\frac{|C_i(t)\cap Y_i|}{|Y_i|}\in[0,1],
+\]
+where $Y_i$ is the nonempty expert mask. Thus $\Risk_i(0)=0$ and $\Risk_i(t)$ is nondecreasing in $t$. The reported risk is the unweighted mean of per-case missed-area fractions, not a pooled voxel-level FNR. Extra-background fraction is $|C_i(t)\setminus Y_i|/|\Omega_i\setminus Y_i|$; area ratio is $|C_i(t)|/|Y_i|$.
+
+\subsection{Global finite-sample CRC}
+For $n$ calibration cases and target $\alpha$, choose the largest feasible threshold
+\[
+ \widehat t=\max\left(\left\{t\in\mathcal{T}:
+ \frac{1+\sum_{i=1}^{n}\Risk_i(t)}{n+1}\le\alpha\right\}
+ \cup\{0\}\right).
+\]
+The explicit value $0$ is a full-mask fallback. The correction may be infeasible at $t>0$ when calibration groups are small; the fallback then has exactly zero loss for this loss definition.
+
+\begin{theorem}[Marginal CRC]
+\label{thm:marginal}
+If $(X_i,Y_i)_{i=1}^{n+1}$ are exchangeable, $Y_i\ne\varnothing$, and the losses above are bounded and nondecreasing over the finite grid, then
+\[
+ \mathbb{E}\big[\Risk_{n+1}(\widehat t)\big]\le\alpha.
+\]
+\end{theorem}
+\begin{IEEEproof}
+For a proof witness, let $t^\star$ be the largest grid value for which $(n+1)^{-1}\sum_{i=1}^{n+1}\Risk_i(t)\le\alpha$. Such a value exists because the full-mask loss is zero. For any calibration-feasible $t$, boundedness gives
+\[
+\frac{1}{n+1}\sum_{i=1}^{n+1}\Risk_i(t)
+\le \frac{1+\sum_{i=1}^{n}\Risk_i(t)}{n+1}\le\alpha,
+\]
+so $\widehat t\le t^\star$ (also when the fallback is selected). Monotonicity implies $\Risk_{n+1}(\widehat t)\le\Risk_{n+1}(t^\star)$. The rule defining $t^\star$ is symmetric in all $n+1$ cases. Exchangeability therefore gives
+\[
+\mathbb{E}\Risk_{n+1}(t^\star)
+=\mathbb{E}\left[\frac{1}{n+1}\sum_{i=1}^{n+1}\Risk_i(t^\star)\right]\le\alpha,
+\]
+which proves the claim.
+\end{IEEEproof}
+
+\subsection{Prediction-time size strata}
+The operational stratum is formed from the frozen model's foreground fraction at threshold $0.5$, a quantity available before seeing the test mask. Fixed cut points $0.10$ and $0.30$ define small, medium, and large proxy groups. Actual ground-truth lesion-size groups are reported only as post-hoc diagnostics and are not used to select a test threshold.
+
+\begin{lemma}[Within-stratum CRC]
+\label{lem:strata}
+Suppose the stratum label is a function of prediction-time covariates and, conditional on test membership in group $g$, the $m_g$ calibration cases and test case are exchangeable within that group. Selecting $\widehat t_g$ by the CRC rule using only the calibration cases in group $g$ gives
+\[
+\mathbb{E}\!\left[\Risk_{n+1}(\widehat t_g)
+\mid G_{n+1}=g,\ m_g\right]\le\alpha.
+\]
+Consequently the looser $\alpha+1/m_g$ bound also holds for $m_g\ge1$.
+\end{lemma}
+\begin{IEEEproof}
+Condition on group membership. The $m_g$ calibration observations and the test observation are exchangeable from the conditional within-group law. Their finite-grid losses remain bounded, monotone, and zero at $t=0$. Applying Theorem~\ref{thm:marginal} to this conditional sample proves the first inequality; the second follows because $1/m_g\ge0$. If no usable threshold is feasible, the full-mask fallback is retained.
+\end{IEEEproof}
+
+The correction requires $(1+\sum_{i\in g}\Risk_i(t))/(m_g+1)\le\alpha$. With zero calibration loss, any nontrivial threshold can first become feasible when $m_g\ge\lceil1/\alpha\rceil-1$ (19 at $\alpha=0.05$). Lower thresholds enlarge masks and may inflate background area; this is measured empirically because CRC gives no distribution-free upper bound on that cost. The lemma does not claim conditional validity for true lesion-size bins, which are unavailable at prediction time.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../results/figures/finite_sample_correction.png}
+\caption{Calibration-risk budget implied by the CRC correction, $\alpha-(1-\alpha)/m$. Shading marks strata too small to admit a nonnegative empirical-loss budget; a threshold becomes feasible at the boundary only with zero observed loss. The figure quantifies the sample-size penalty, not the data-dependent background-area cost, which is measured in Table~\ref{tab:stratum-cost}.}
+\label{fig:correction}
+\end{figure}
+
+\subsection{Estimated-weight shift analysis}
+For a source distribution $P$ and target $Q\ll P$, ideal covariate-shift weights are $w(x)=dQ_X/dP_X$ \cite{tibshirani2019shift}. The exploratory procedure trains a standardized logistic domain classifier using unlabeled source and target cases, estimates odds for source calibration cases, and clips ratios to $[0.2,5]$. Weighted threshold selection replaces the unit correction by the upper bound $w_{\max}=5$:
+\[
+\frac{\sum_{i=1}^{n}\widehat w_i\Risk_i(t)+w_{\max}}
+{\sum_{i=1}^{n}\widehat w_i+w_{\max}}\le\alpha.
+\]
+The exact weighted guarantee assumes correct known ratios and the corresponding weighted-exchangeability conditions; estimated and clipped ratios do not meet that premise. For $0\le L\le1$,
+$|\mathbb{E}_P[(\widehat w-w)L]|\le\mathbb{E}_P|\widehat w-w|$,
+but this study does not estimate a valid bound on the right-hand side. Weight clipping, domain-classifier diagnostics, and effective sample size are reported; weighted results are not presented as guaranteed.
+
+\subsection{Operating rules}
+We compare six rules: Fixed 0.5, Global CRC, Size-wise CRC, Temperature, Learn-then-Test (LTT), and per-image Platt. All use the same 201-value grid. CRC uses the finite correction above; LTT uses fixed-sequence Chernoff--Hoeffding tests \cite{angelopoulos2021ltt}. Platt slope and predicted-size effects are fitted on separate tuning cases. Temperature is fitted on tuning pixels and assessed with calibration diagnostics. For positive temperature scaling, the 0.5 mask is identical to Fixed 0.5, so equal hard-mask results are expected by construction. None of these post-hoc rules retrains a segmenter.
+
+\begin{table}[t]
+\centering
+\caption{Operating-rule summary.}
+\label{tab:baselines}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{p{0.23\columnwidth}p{0.65\columnwidth}}
+\toprule
+Rule & Data used and decision\\
+\midrule
+Fixed 0.5 & No fitted threshold; use $t=0.5$.\\
+Global CRC & Use CRC calibration losses to select one finite-grid threshold.\\
+Size-wise CRC & Select a CRC threshold within each prediction-time proxy group.\\
+Temperature & Fit scalar temperature on tuning pixels; use default 0.5 decision boundary.\\
+LTT & Apply fixed-sequence tests to calibration risks at the selected target.\\
+Per-image Platt & Fit score and predicted-size effects on tuning cases; round per-image thresholds to the grid.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Data and experimental protocol}
+\subsection{Cohorts and frozen models}
+ISIC 2018 Task 1 contributes 100 validation and 1,000 official test images \cite{codella2019isic}. The frozen SegFormer-B2 model \cite{xie2021segformer} checkpoint reports training on 2,594 ISIC training images \cite{segformer_isic_checkpoint}; its pinned revision and weight hash are recorded in the provenance file. The evaluation case IDs were checked against the official training IDs. PH\textsuperscript{2} contributes 200 expert-segmented dermoscopic images from Hospital Pedro Hispano \cite{mendonca2013ph2}. The same frozen model is used without fine-tuning. Exact decoded-pixel and 64-bit perceptual-hash screening found no PH\textsuperscript{2} match in the 2,594 training images or 1,100 ISIC evaluation images; this screen reduces, but cannot eliminate, the possibility of unobserved image overlap.
+
+BraTS 2020 contributes 83 labelled cases with all four MRI modalities and tumour labels \cite{bakas2020brats}. The official MONAI SegResNet bundle is trained on BraTS 2018, but exact checkpoint training IDs are unavailable \cite{monai_brats_bundle}; all available BraTS 2018-mapped cases were conservatively excluded. This does not prove that the remaining cases are disjoint from training. Whole tumour (WT) and tumour core (TC) are two regions within this single dataset, not two independent datasets. The local MSD Task07 Pancreas checkpoint was not evaluated: exact training IDs could not be verified and labelled Task07 training cases could not support an independent test \cite{mckinney2022msd}.
+
+\subsection{Inference and mask construction}
+The dermoscopy images are converted to RGB, resized to the model's $512\times512$ grid, normalized with ImageNet channel statistics, and passed through the frozen SegFormer checkpoint. Binary masks are area-resized to the same grid and binarized at 0.5. We retain model scores rather than recalibrating the network. The CRC risk is consequently a fraction of positive grid pixels; it is not corrected for original image resolution or physical lesion area.
+
+For BraTS, the four channels are ordered as T1ce, T1, T2, and FLAIR, normalized channel-wise over nonzero voxels, and passed to the frozen sliding-window SegResNet. The bundle produces three sigmoid score volumes. WT scores are the voxel-wise maximum over all channels; TC scores are the maximum over channels corresponding to labels 1 and 4, so thresholding these maxima matches the union of the bundle's thresholded channels. We use 3-D voxel fractions, not physical volume weighted by voxel spacing. The per-case histogram stores counts at all 201 thresholds, allowing exact search on the finite score grid without repeatedly loading image arrays.
+
+\subsection{Splits and metrics}
+Each dataset has a seeded fixed holdout with a tuning subset kept separate from CRC calibration and final test. ISIC uses 20 tuning cases, 80 calibration cases, and 999 valid official-test cases; PH\textsuperscript{2} uses 30, 120, and 50; BraTS uses 10, 36, and 37. The ISIC and PH\textsuperscript{2} resplits use 70/30 calibration/evaluation partitions of their 1,079- and 170-case non-tuning pools. BraTS instead uses 1,000 50/50 partitions of its 73-case non-tuning pool. The baseline-tuning subset remains fixed. Resplits overlap, so their means and 5th--95th percentiles describe partition sensitivity and are not confidence intervals. The prespecified target in the main comparison is $\alpha=0.05$. We report mean per-case missed-area percentage, prediction-time small-proxy-group risk, extra-background fraction, and area ratio. Single-holdout intervals use case-level bootstrap resampling and are conditional on that test cohort. Split-level tables and aggregate figures are supplied with the repository; image-level score maps remain in external caches, and the PH\textsuperscript{2} archive is not redistributed.
+
+\subsection{Implementation and reproducibility}
+The fixed role assignment uses seed 1503; calibration-only and pooled resplit sequences use seeds 1504 and 3529, respectively. All threshold searches use the 201-point grid, and the 1,000 split summaries are regenerated from the saved per-case score maps. PH\textsuperscript{2} inference used the frozen, hash-verified checkpoint on an RTX 3050 with CUDA; pre-existing ISIC and BraTS inference caches were reused. The code, model revision, hashes, data-access instructions, and external-cache paths are documented with the experiment outputs. No model weights or dataset labels are fitted on final-test cases.
+
+\subsection{Named-institution cross-cohort protocol}
+The site analysis uses only 299 ISIC test cases explicitly attributed to the Department of Dermatology, Medical University of Vienna, and the 200 PH\textsuperscript{2} cases attributed by the original source to Hospital Pedro Hispano. Anonymous ISIC attribution labels are excluded. In each of 200 overlapping splits per direction, 35\% of each site is used for unlabeled domain fitting; the rest supplies source calibration and target test (130/194 or 194/130 cases, depending on direction). We compare Fixed 0.5, Global CRC, Size-wise CRC, and estimated-weighted global and size-wise CRC. The BraTS site metadata were also examined, but no BraTS site group met the prespecified 40-case minimum for both source calibration and target evaluation; those labels are not used to manufacture a hospital comparison. The design is a named-institution, cross-dataset transfer analysis, not a causal isolation of hospital effects: institution, dataset, acquisition protocol, and possibly population differ together.
+
+\section{Results}
+\subsection{One-thousand-resplit comparison}
+Fig.~\ref{fig:resplits} summarizes the six rules at $\alpha=0.05$. Values are means across 1,000 overlapping resplits. On ISIC, Global and Size-wise CRC had 4.91\% and 4.69\% overall missed area; the small-proxy risks were 6.21\% and 4.56\%, with 6.08\% and 6.42\% extra-background fraction. On PH\textsuperscript{2}, the corresponding values were 4.20\% and 3.19\% overall, 2.93\% and 0.00\% small-proxy risk, and 2.53\% and 8.45\% extra background. The zero small-proxy risk is empirical and can reflect conservative fallback behavior.
+
+For BraTS WT, Global CRC gave 2.41\% overall and 3.56\% small-proxy missed area; Size-wise CRC returned full masks in the small calibration strata, giving zero missed area but 100\% extra-background fraction and mean predicted/true area ratio 153.2. For TC, Global CRC gave 2.58\% overall and 2.23\% small-proxy risk; Size-wise CRC again fell back to full masks, with 100\% extra background and area ratio 757.0. These outcomes show why risk must be read jointly with segmentation cost and group calibration counts.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../results/figures/cross_dataset_resplit_comparison.png}
+\caption{Six operating rules over 1,000 overlapping resplits at $\alpha=0.05$ (70/30 on ISIC and PH\textsuperscript{2}; 50/50 on BraTS). Small groups are prediction-time size proxies. BraTS WT and TC are separate regions from one dataset. The dashed line marks 5\% on the missed-area panels; no such target is imposed on extra-background fraction.}
+\label{fig:resplits}
+\end{figure*}
+
+\begin{table*}[t]
+\centering
+\caption{Mean results across 1,000 overlapping resplits at $\alpha=0.05$. Small risk is conditional on the prediction-time small-size proxy. Extra background is the percentage of true background predicted as lesion.}
+\label{tab:resplit-values}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrr}
+\toprule
+Cohort & Method & Miss (\%) & Small-proxy miss (\%) & Extra background (\%)\\
+\midrule
+ISIC & Fixed 0.5 & 5.220 & 6.410 & 5.583\\
+ & Global CRC & 4.910 & 6.208 & 6.080\\
+ & Size-wise CRC & 4.688 & 4.558 & 6.418\\
+ & Temperature & 5.220 & 6.410 & 5.583\\
+ & Learn-then-Test & 3.210 & 5.031 & 10.061\\
+ & Per-image Platt & 8.789 & 11.833 & 6.038\\
+\midrule
+PH\textsuperscript{2} & Fixed 0.5 & 1.764 & 1.232 & 5.955\\
+ & Global CRC & 4.202 & 2.934 & 2.526\\
+ & Size-wise CRC & 3.194 & 0.000 & 8.452\\
+ & Temperature & 1.764 & 1.232 & 5.955\\
+ & Learn-then-Test & 1.022 & 0.559 & 10.001\\
+ & Per-image Platt & 4.935 & 7.174 & 5.701\\
+\midrule
+BraTS WT & Fixed 0.5 & 11.569 & 14.797 & 0.058\\
+ & Global CRC & 2.406 & 3.564 & 0.377\\
+ & Size-wise CRC & 0.000 & 0.000 & 100.000\\
+ & Temperature & 11.569 & 14.797 & 0.058\\
+ & Learn-then-Test & 0.000 & 0.000 & 100.000\\
+ & Per-image Platt & 9.007 & 11.999 & 0.082\\
+\midrule
+BraTS TC & Fixed 0.5 & 11.995 & 11.356 & 0.021\\
+ & Global CRC & 2.577 & 2.231 & 0.220\\
+ & Size-wise CRC & 0.000 & 0.000 & 100.000\\
+ & Temperature & 11.995 & 11.356 & 0.021\\
+ & Learn-then-Test & 0.000 & 0.000 & 100.000\\
+ & Per-image Platt & 9.910 & 9.452 & 0.029\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Size-wise CRC calibration count and empirical subgroup cost, averaged over 1,000 resplits at $\alpha=0.05$. The threshold-selection guarantee is for the proxy group; the displayed background fraction is empirical.}
+\label{tab:stratum-cost}
+\scriptsize
+\begin{tabular}{llrrr}
+\toprule
+Cohort & Proxy group & Mean calibration count $m_g$ & Miss (\%) & Extra background (\%)\\
+\midrule
+ISIC & Small & 130.0 & 4.558 & 1.692\\
+ & Medium & 346.3 & 4.761 & 2.630\\
+ & Large & 278.7 & 4.658 & 13.352\\
+\midrule
+PH\textsuperscript{2} & Small & 5.7 & 0.000 & 100.000\\
+ & Medium & 59.5 & 3.421 & 1.479\\
+ & Large & 53.8 & 3.288 & 6.894\\
+\midrule
+BraTS WT & Small & 12.9 & 0.000 & 100.000\\
+ & Medium & 12.2 & 0.000 & 100.000\\
+ & Large & 10.8 & 0.000 & 100.000\\
+\midrule
+BraTS TC & Small & 13.4 & 0.000 & 100.000\\
+ & Medium & 11.3 & 0.000 & 100.000\\
+ & Large & 11.3 & 0.000 & 100.000\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The temperature row matches Fixed 0.5 because positive temperature scaling preserves the $0.5$ decision boundary. LTT can be very conservative: on BraTS it returned full masks in all displayed resplits. Per-image Platt does not dominate CRC uniformly. The full tables include all three size proxies and per-case metrics.
+
+\subsection{Post-hoc risk by annotated lesion size}
+To expose whether a prediction-time proxy hides errors on truly small lesions, we also group evaluation cases using the ground-truth lesion fraction and the same numerical cut points. These groups are unavailable to the predictor, so this is a descriptive audit rather than a conditional guarantee. For ISIC, Global CRC had 3.20\%, 2.70\%, and 8.69\% mean missed area in small, medium, and large true-size bins; Size-wise CRC had 2.16\%, 2.93\%, and 8.38\%. For PH\textsuperscript{2}, the corresponding values were 2.11/3.47/5.58\% and 0.33/3.28/3.64\%. The two BraTS region analyses are shown separately below; their Size-wise CRC zeros again arise from full-mask fallbacks.
+
+\begin{table*}[t]
+\centering
+\caption{Empirical missed-area percentage by post-hoc ground-truth size bin across 1,000 resplits at $\alpha=0.05$. These are not conditional CRC guarantees because true size is unavailable at prediction time.}
+\label{tab:true-size}
+\scriptsize
+\begin{tabular}{llrrr}
+\toprule
+Cohort & Method & Small true size & Medium true size & Large true size\\
+\midrule
+ISIC & Global CRC & 3.195 & 2.698 & 8.688\\
+ & Size-wise CRC & 2.158 & 2.925 & 8.375\\
+\midrule
+PH\textsuperscript{2} & Global CRC & 2.113 & 3.466 & 5.584\\
+ & Size-wise CRC & 0.326 & 3.283 & 3.642\\
+\midrule
+BraTS WT & Global CRC & 2.552 & 2.189 & 2.513\\
+ & Size-wise CRC & 0.000 & 0.000 & 0.000\\
+\midrule
+BraTS TC & Global CRC & 4.118 & 1.049 & 1.816\\
+ & Size-wise CRC & 0.000 & 0.000 & 0.000\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Sensitivity to the target risk}
+Across the same 1,000 resplits, increasing $\alpha$ generally raises observed missed area and reduces background cost, but size-wise CRC can remain inefficient when a proxy group is small. Table~\ref{tab:alpha-sensitivity} makes this tradeoff explicit at three targets. In BraTS, both rules return full masks for some low-$\alpha$ settings; at $\alpha=0.05$, size-wise CRC still uses full masks in WT and TC, while at $\alpha=0.10$ its mean extra-background fractions remain 16.69\% and 20.28\%. These are empirical averages over overlapping splits, not additional finite-sample guarantees or confidence intervals.
+
+\begin{table*}[t]
+\centering
+\caption{Sensitivity to target risk across the same 1,000 resplits. Entries are mean missed area and extra-background fraction (\%). Full-mask fallbacks have zero miss and 100\% extra background.}
+\label{tab:alpha-sensitivity}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Cohort & $\alpha$ & Global miss & Global extra bg. & Size-wise miss & Size-wise extra bg.\\
+\midrule
+ISIC & 0.025 & 2.384 & 13.379 & 1.894 & 27.695\\
+ & 0.050 & 4.910 & 6.080 & 4.688 & 6.418\\
+ & 0.100 & 9.844 & 1.979 & 9.629 & 2.650\\
+\midrule
+PH\textsuperscript{2} & 0.025 & 1.720 & 6.259 & 0.898 & 39.553\\
+ & 0.050 & 4.202 & 2.526 & 3.194 & 8.452\\
+ & 0.100 & 8.707 & 0.871 & 7.651 & 5.749\\
+\midrule
+BraTS WT & 0.025 & 0.000 & 100.000 & 0.000 & 100.000\\
+ & 0.050 & 2.406 & 0.377 & 0.000 & 100.000\\
+ & 0.100 & 7.489 & 0.106 & 2.367 & 16.688\\
+\midrule
+BraTS TC & 0.025 & 0.000 & 100.000 & 0.000 & 100.000\\
+ & 0.050 & 2.577 & 0.220 & 0.000 & 100.000\\
+ & 0.100 & 7.638 & 0.044 & 2.724 & 20.284\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Temperature-scaling diagnostics}
+Temperature scaling is assessed on sampled held-out pixel/voxel scores using negative log-likelihood (NLL) and 15-bin expected calibration error (ECE). These are score-calibration summaries, not CRC risk guarantees, and their sampling schemes differ between 2-D images and 3-D volumes. ISIC NLL/ECE changed from 0.1794/0.0326 to 0.1376/0.0176. PH\textsuperscript{2} NLL improved from 0.1121 to 0.0935, while ECE changed from 0.0356 to 0.0364. BraTS WT changed from 0.0997/0.0096 to 0.0991/0.0087; TC changed from 0.0656/0.0147 to 0.0597/0.0046. Calibration changes are not uniformly favorable. The hard mask at 0.5 remains unchanged under positive scalar temperature scaling, so soft-score changes do not explain different segmentation-risk results.
+
+\begin{table}[t]
+\centering
+\caption{Held-out score-calibration diagnostics before and after temperature scaling.}
+\label{tab:ece}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lrrrr}
+\toprule
+Cohort & NLL (raw) & NLL (temp.) & ECE (raw) & ECE (temp.)\\
+\midrule
+ISIC & 0.1794 & 0.1376 & 0.0326 & 0.0176\\
+BraTS WT & 0.0997 & 0.0991 & 0.0096 & 0.0087\\
+BraTS TC & 0.0656 & 0.0597 & 0.0147 & 0.0046\\
+PH\textsuperscript{2} & 0.1121 & 0.0935 & 0.0356 & 0.0364\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../results/ph2/figures/ph2_reliability.png}
+\caption{PH\textsuperscript{2} reliability diagnostics on the fixed 50-case test set. For each case, 2,048 pixels are sampled; this plot is a score-calibration diagnostic, not a CRC risk guarantee.}
+\label{fig:ph2-reliability}
+\end{figure}
+
+\subsection{Fixed-holdout observations}
+On the fixed official ISIC test holdout (999 valid cases), Global and Size-wise CRC had 3.71\% and 1.80\% mean missed area. The PH\textsuperscript{2} fixed holdout contains 50 cases; observed missed area was 2.12\% for Global and 1.25\% for Size-wise CRC, versus 0.64\% for Fixed 0.5 and 0.07\% for LTT. These are finite-test observations, not estimates of guaranteed risks. BraTS fixed-holdout results and confidence intervals are provided in the CSV outputs; the exact checkpoint training fold remains unavailable.
+
+\begin{table}[t]
+\centering
+\caption{Observed missed-area percentage on the fixed seeded test holdouts.}
+\label{tab:holdout}
+\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+Cohort ($n$) & Fixed & Global & Size-wise & LTT\\
+\midrule
+ISIC (999) & 5.175 & 3.708 & 1.801 & 0.000\\
+PH\textsuperscript{2} (50) & 0.638 & 2.115 & 1.253 & 0.072\\
+BraTS WT (37) & 10.206 & 1.246 & 0.000 & 0.000\\
+BraTS TC (37) & 7.926 & 0.261 & 0.000 & 0.000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The holdout tradeoff is visible in the accompanying cost metrics. ISIC Size-wise CRC had 29.64\% extra-background fraction and area ratio 6.09, compared with 8.48\% and 1.19 for Global CRC; its lower observed missed area came with substantial mask expansion. PH\textsuperscript{2} Global and Size-wise CRC had 3.65\% and 8.04\% extra background. On BraTS, the size-wise and LTT zero-risk holdout results use full-mask fallback (100\% extra background; WT area ratio 159.0 and TC 582.6). Case-bootstrap intervals are included with the tables; they quantify sampling uncertainty within a fixed cohort and do not establish CRC validity under a different distribution.
+
+\subsection{Cross-institution transfer}
+Across 200 overlapping splits per direction, Pedro Hispano-to-Vienna mean missed area was 5.35\% for Global CRC and 3.97\% for Size-wise CRC; extra-background fractions were 1.46\% and 13.13\%. Estimated weighted CRC reduced mean missed area to 0.76\% with 17.93\% extra background; estimated weighted Size-wise CRC gave 0.001\% risk with 99.59\% extra background. In the reverse direction, Global and Size-wise CRC gave 3.55\% and 2.92\% risk (2.83\% and 5.29\% extra background); estimated weighted CRC gave 2.27\% risk and 4.52\% extra background, while estimated weighted Size-wise CRC gave 0.12\% risk and 77.58\% extra background. The wide cost/risk tradeoff and estimated-ratio error preclude claiming a weighted guarantee.
+
+The fixed-threshold results were 2.17\% risk / 4.25\% extra background from Pedro Hispano to Vienna and 1.72\% / 5.74\% in the reverse direction. Mean in-sample domain-classifier AUCs were 0.767 and 0.764; mean effective-sample-size ratios were 0.695 and 0.739, and 11.6\%--11.7\% of source calibration weights were clipped. These diagnostics show distinguishable cohorts and a reduction in effective calibration size, but do not validate the density ratios: the AUC is in-sample, and no independent estimate of $\mathbb{E}_P|\widehat w-w|$ is available.
+
+\begin{table*}[t]
+\centering
+\caption{Cross-institution cross-cohort transfer: mean target missed area and extra-background fraction (\%), over 200 overlapping splits per direction.}
+\label{tab:shift-values}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{p{0.58\textwidth}rr}
+\toprule
+Direction and method & Miss & Extra background\\
+\midrule
+\multicolumn{3}{l}{Pedro Hispano $\to$ Vienna}\\
+Fixed 0.5 & 2.168 & 4.250\\
+Global CRC & 5.350 & 1.458\\
+Size-wise CRC & 3.971 & 13.133\\
+Weighted CRC (estimated) & 0.757 & 17.933\\
+Weighted Size-wise CRC (estimated) & 0.001 & 99.594\\
+\midrule
+\multicolumn{3}{l}{Vienna $\to$ Pedro Hispano}\\
+Fixed 0.5 & 1.720 & 5.739\\
+Global CRC & 3.548 & 2.833\\
+Size-wise CRC & 2.921 & 5.292\\
+Weighted CRC (estimated) & 2.274 & 4.516\\
+Weighted Size-wise CRC (estimated) & 0.122 & 77.582\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../results/hospital_shift/figures/hospital_shift_comparison.png}
+\caption{Named-institution cross-dataset shift: mean target missed area and extra-background fraction over 200 overlapping splits per direction. Weighted methods use estimated and clipped density ratios; the plot is exploratory.}
+\label{fig:shift}
+\end{figure}
+
+\section{Discussion}
+The guarantee controls expected case-level missed lesion area, not every patient's loss, voxel-pooled risk, true-size conditional risk, or specificity. The proxy strata are deployable but imperfect: the small-proxy result is not a guarantee conditional on true lesion size. The observed subgroups, fixed test sets, and repeated splits are empirical. The small BraTS strata illustrate the finite-sample tradeoff: valid risk control can require an uninformative full-mask output. Reporting only missed area would obscure that cost.
+
+The cross-institution analysis has enough cases for repeated source-calibration and target-evaluation groups, but it compares different datasets as well as institutions. The logistic domain classifier uses unlabeled predictions and image-level score summaries; its ratio estimates can be misspecified, and clipping adds bias. Reported density-ratio-weighted results are therefore exploratory. A stronger hospital study would use multiple institutions within a common acquisition protocol, prospectively defined independent cohorts, and known or rigorously validated shift ratios.
+
+The main limitations are the finite PH\textsuperscript{2} overlap screen (which cannot rule out every transformed duplicate), the undisclosed BraTS checkpoint training fold, small sample sizes for some strata, model/dataset confounding in the institution comparison, and the absence of external clinical utility or reader studies. CRC adds no guarantee under distribution shift without its assumptions. The SegFormer-based dermoscopy experiments use a score map not clinically calibrated as a probability; the MRI model outputs are likewise treated only as scores.
+
+\section{Conclusion}
+We presented a post-hoc audit of six threshold-selection baselines on frozen lesion segmenters, with a finite-sample CRC proof and a within-stratum extension. Empirical results show that subgroup risk and extra-background cost must be reported together; small calibration groups can force full masks. Named-institution transfer was evaluated without treating anonymous labels as hospitals, while estimated-weight results were kept separate from exact guarantees. No method novelty is claimed, and all independence and checkpoint-provenance limits remain explicit.
+
+\clearpage
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

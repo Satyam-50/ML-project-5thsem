@@ -1,0 +1,40 @@
+# Local data and downloaded archives
+data/
+datasets/
+*.zip
+*.tar
+*.nii
+*.nii.gz
+*.part
+/docs/Project 1 (About this project).pdf
+/paper/archive/legacy/
+/notebooks/
+
+# Local environments and model checkpoints
+.venv/
+venv/
+models/**/*.pt
+models/**/*.pth
+*.egg-info/
+paper/build/
+
+# External prediction caches; retain experiment tables and figures
+results/**/maps/
+results/**/predictions/
+results/**/slices/
+results/**/*.npz
+results/**/archive_collection_*.csv
+results/**/case_metrics.csv
+results/**/cases.csv
+results/**/excluded.csv
+results/**/independence_audit_cases.csv
+results/**/roles.csv
+results/**/cache_paths.json
+results/*_smoke/
+results/isic/figures/isic_qualitative_grid.png
+results/ph2/figures/ph2_qualitative_overlays.png
+
+# Python and notebook execution artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

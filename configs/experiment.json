@@ -1,0 +1,37 @@
+{
+  "post_hoc": true,
+  "model_retraining": false,
+  "isic": {
+    "official_splits": [
+      "validation",
+      "test"
+    ],
+    "image_grid": 512,
+    "seed": 1503,
+    "random_resplits": 1000,
+    "size_edges": [
+      0.1,
+      0.3
+    ],
+    "risk_targets": [
+      0.025,
+      0.05,
+      0.1
+    ]
+  },
+  "brats": {
+    "eligibility": "exclude cases mapped to BraTS 2018 IDs",
+    "target_regions": [
+      "whole_tumour",
+      "tumour_core"
+    ],
+    "threshold_grid_step": 0.005,
+    "size_groups": 3,
+    "random_resplits": 1000,
+    "seed": 1503
+  },
+  "pancreas": {
+    "evaluation_status": "blocked",
+    "reason": "No verified labelled cohort independent of the Task07-pretrained checkpoint"
+  }
+}

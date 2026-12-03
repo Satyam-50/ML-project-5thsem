@@ -1,0 +1,1 @@
+scenario,method,n_src_cal,n_tgt_test,ess_mean,ess_ratio_mean,clip_frac_mean,mean_threshold,mean_miss_pct,miss_p95,mean_bg_pct,mean_area_ratio,mean_dice,mean_iou,mean_precision,mean_recall,mean_fnr

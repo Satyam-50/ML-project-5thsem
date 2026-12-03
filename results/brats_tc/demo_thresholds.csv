@@ -1,0 +1,13 @@
+group,target,n_cal,threshold
+all,0.025,36,0.0
+small,0.025,22,0.0
+medium,0.025,11,0.0
+large,0.025,3,0.0
+all,0.05,36,0.02
+small,0.05,22,0.0
+medium,0.05,11,0.0
+large,0.05,3,0.0
+all,0.1,36,0.185
+small,0.1,22,0.06
+medium,0.1,11,0.085
+large,0.1,3,0.0

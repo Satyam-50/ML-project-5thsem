@@ -1,0 +1,1001 @@
+id,lesion_id,patient_id,collection,entity,reason
+ISIC_0012169,,,official test,ISIC_0012169,unknown patient
+ISIC_0012236,,,official test,ISIC_0012236,unknown patient
+ISIC_0012292,,,official test,ISIC_0012292,unknown patient
+ISIC_0012302,,,official test,ISIC_0012302,unknown patient
+ISIC_0012337,,,official test,ISIC_0012337,unknown patient
+ISIC_0012373,,,official test,ISIC_0012373,unknown patient
+ISIC_0012405,,,official test,ISIC_0012405,unknown patient
+ISIC_0012418,,,official test,ISIC_0012418,unknown patient
+ISIC_0012456,,,official test,ISIC_0012456,unknown patient
+ISIC_0012472,,,official test,ISIC_0012472,unknown patient
+ISIC_0012479,,,official test,ISIC_0012479,unknown patient
+ISIC_0012558,,,official test,ISIC_0012558,unknown patient
+ISIC_0012559,,,official test,ISIC_0012559,unknown patient
+ISIC_0012560,,,official test,ISIC_0012560,unknown patient
+ISIC_0012563,,,official test,ISIC_0012563,unknown patient
+ISIC_0012564,,,official test,ISIC_0012564,unknown patient
+ISIC_0012566,,,official test,ISIC_0012566,unknown patient
+ISIC_0012572,,,official test,ISIC_0012572,unknown patient
+ISIC_0012591,,,official test,ISIC_0012591,unknown patient
+ISIC_0012592,,,official test,ISIC_0012592,unknown patient
+ISIC_0012596,,,official test,ISIC_0012596,unknown patient
+ISIC_0012599,,,official test,ISIC_0012599,unknown patient
+ISIC_0012603,,,official test,ISIC_0012603,unknown patient
+ISIC_0012606,,,official test,ISIC_0012606,unknown patient
+ISIC_0012607,,,official test,ISIC_0012607,unknown patient
+ISIC_0012611,,,official test,ISIC_0012611,unknown patient
+ISIC_0012624,,,official test,ISIC_0012624,unknown patient
+ISIC_0012625,,,official test,ISIC_0012625,unknown patient
+ISIC_0012634,,,official test,ISIC_0012634,unknown patient
+ISIC_0012647,,,official test,ISIC_0012647,unknown patient
+ISIC_0012650,,,official test,ISIC_0012650,unknown patient
+ISIC_0012651,,,official test,ISIC_0012651,unknown patient
+ISIC_0012698,IL_4441149,,official test,lesion_id=IL_4441149,unknown patient
+ISIC_0012925,IL_3550952,,official test,lesion_id=IL_3550952,unknown patient
+ISIC_0012935,IL_0694833,,official test,lesion_id=IL_0694833,unknown patient
+ISIC_0012948,IL_0580845,,official test,lesion_id=IL_0580845,unknown patient
+ISIC_0013143,IL_9740929,,official test,lesion_id=IL_9740929,unknown patient
+ISIC_0014676,IL_1380863,IP_7813182,official test,lesion_id=IL_1380863,known train/validation entity
+ISIC_0014758,IL_3254553,IP_3807646,official test,lesion_id=IL_3254553,eligible
+ISIC_0014759,IL_9287667,IP_7607571,official test,lesion_id=IL_9287667,eligible
+ISIC_0014887,IL_1849606,IP_2803450,official test,lesion_id=IL_1849606,known train/validation entity
+ISIC_0014888,IL_8561856,IP_5495912,official test,lesion_id=IL_8561856,known train/validation entity
+ISIC_0014905,IL_5302100,IP_7938332,official test,lesion_id=IL_5302100,eligible
+ISIC_0014906,IL_8187568,IP_4352021,official test,lesion_id=IL_8187568,known train/validation entity
+ISIC_0014953,IL_8517824,IP_4576198,official test,lesion_id=IL_8517824,known train/validation entity
+ISIC_0014967,IL_1405279,IP_0656182,official test,lesion_id=IL_1405279,eligible
+ISIC_0014976,IL_7801472,IP_2458043,official test,lesion_id=IL_7801472,known train/validation entity
+ISIC_0014997,IL_1552082,IP_2160963,official test,lesion_id=IL_1552082,eligible
+ISIC_0015001,IL_2031122,IP_2406297,official test,lesion_id=IL_2031122,known train/validation entity
+ISIC_0015029,IL_2950715,IP_4281851,official test,lesion_id=IL_2950715,known train/validation entity
+ISIC_0015069,IL_0910467,IP_5515826,official test,lesion_id=IL_0910467,known train/validation entity
+ISIC_0015074,IL_1017725,IP_6624869,official test,lesion_id=IL_1017725,known train/validation entity
+ISIC_0015085,IL_3363888,IP_8435831,official test,lesion_id=IL_3363888,known train/validation entity
+ISIC_0015088,IL_4787431,IP_0630443,official test,lesion_id=IL_4787431,known train/validation entity
+ISIC_0015092,IL_2326794,IP_8222801,official test,lesion_id=IL_2326794,eligible
+ISIC_0015094,IL_0220403,IP_0087939,official test,lesion_id=IL_0220403,known train/validation entity
+ISIC_0015104,IL_1367590,IP_6997258,official test,lesion_id=IL_1367590,known train/validation entity
+ISIC_0015117,IL_4624605,IP_0890476,official test,lesion_id=IL_4624605,known train/validation entity
+ISIC_0015120,IL_9980963,IP_8429800,official test,lesion_id=IL_9980963,known train/validation entity
+ISIC_0015121,IL_6388473,IP_4497472,official test,lesion_id=IL_6388473,known train/validation entity
+ISIC_0015137,IL_8221663,IP_9495527,official test,lesion_id=IL_8221663,eligible
+ISIC_0015154,IL_4642935,IP_8637061,official test,lesion_id=IL_4642935,eligible
+ISIC_0015165,IL_5360151,IP_1584328,official test,lesion_id=IL_5360151,known train/validation entity
+ISIC_0015169,IL_1343052,IP_1938322,official test,lesion_id=IL_1343052,known train/validation entity
+ISIC_0015227,IL_9951862,IP_7108438,official test,lesion_id=IL_9951862,eligible
+ISIC_0015228,IL_4373736,IP_9953240,official test,lesion_id=IL_4373736,eligible
+ISIC_0015257,IL_1542751,IP_0398447,official test,lesion_id=IL_1542751,known train/validation entity
+ISIC_0015261,IL_5546986,IP_9289078,official test,lesion_id=IL_5546986,eligible
+ISIC_0015265,IL_3144992,IP_6927289,official test,lesion_id=IL_3144992,known train/validation entity
+ISIC_0015275,IL_1715360,IP_7572876,official test,lesion_id=IL_1715360,eligible
+ISIC_0015281,IL_2235202,IP_1499067,official test,lesion_id=IL_2235202,eligible
+ISIC_0015290,IL_5167421,IP_2500938,official test,lesion_id=IL_5167421,known train/validation entity
+ISIC_0015338,IL_6372664,IP_2241654,official test,lesion_id=IL_6372664,eligible
+ISIC_0015350,IL_2326794,IP_8222801,official test,lesion_id=IL_2326794,another image from same entity
+ISIC_0015352,IL_5322390,IP_8915265,official test,lesion_id=IL_5322390,known train/validation entity
+ISIC_0015365,IL_1132140,IP_2442737,official test,lesion_id=IL_1132140,known train/validation entity
+ISIC_0015366,IL_5900280,IP_9171674,official test,lesion_id=IL_5900280,known train/validation entity
+ISIC_0015375,IL_7826077,IP_6567265,official test,lesion_id=IL_7826077,eligible
+ISIC_0015380,IL_5927519,IP_9519460,official test,lesion_id=IL_5927519,eligible
+ISIC_0015381,IL_7574650,IP_3568250,official test,lesion_id=IL_7574650,eligible
+ISIC_0015385,IL_1723718,IP_3031329,official test,lesion_id=IL_1723718,eligible
+ISIC_0015389,IL_8965036,IP_8167723,official test,lesion_id=IL_8965036,eligible
+ISIC_0015398,IL_6719866,IP_6616274,official test,lesion_id=IL_6719866,known train/validation entity
+ISIC_0015399,IL_9348040,IP_0303099,official test,lesion_id=IL_9348040,eligible
+ISIC_0015408,IL_7601729,IP_2414786,official test,lesion_id=IL_7601729,eligible
+ISIC_0015430,IL_1703339,IP_8670872,official test,lesion_id=IL_1703339,known train/validation entity
+ISIC_0015435,IL_7951935,IP_3639010,official test,lesion_id=IL_7951935,eligible
+ISIC_0015438,IL_2490049,IP_1077076,official test,lesion_id=IL_2490049,known train/validation entity
+ISIC_0015441,IL_4369322,IP_5703644,official test,lesion_id=IL_4369322,known train/validation entity
+ISIC_0015448,IL_8447745,IP_2579316,official test,lesion_id=IL_8447745,known train/validation entity
+ISIC_0015450,IL_8447745,IP_2579316,official test,lesion_id=IL_8447745,known train/validation entity
+ISIC_0015451,IL_8447745,IP_2579316,official test,lesion_id=IL_8447745,known train/validation entity
+ISIC_0015463,IL_1455619,IP_6645311,official test,lesion_id=IL_1455619,known train/validation entity
+ISIC_0015469,IL_1818051,IP_3798402,official test,lesion_id=IL_1818051,known train/validation entity
+ISIC_0015470,IL_4377550,IP_5007260,official test,lesion_id=IL_4377550,known train/validation entity
+ISIC_0015473,IL_0312324,IP_0688856,official test,lesion_id=IL_0312324,known train/validation entity
+ISIC_0015478,IL_3945000,IP_7795503,official test,lesion_id=IL_3945000,known train/validation entity
+ISIC_0015479,IL_0540776,IP_7795503,official test,lesion_id=IL_3945000,known train/validation entity
+ISIC_0015486,IL_3547852,IP_0792978,official test,lesion_id=IL_3547852,known train/validation entity
+ISIC_0015501,IL_1715360,IP_7572876,official test,lesion_id=IL_1715360,another image from same entity
+ISIC_0015502,IL_7863876,IP_3774474,official test,lesion_id=IL_7863876,eligible
+ISIC_0015504,IL_5611413,IP_2466920,official test,lesion_id=IL_5611413,eligible
+ISIC_0015507,IL_9775187,IP_4732713,official test,lesion_id=IL_9775187,eligible
+ISIC_0015520,IL_2831747,IP_2894511,official test,lesion_id=IL_2831747,known train/validation entity
+ISIC_0015521,IL_1036779,IP_5457307,official test,lesion_id=IL_3553675,known train/validation entity
+ISIC_0015524,IL_4050605,IP_3602221,official test,lesion_id=IL_4050605,known train/validation entity
+ISIC_0015525,IL_7601729,IP_2414786,official test,lesion_id=IL_7601729,another image from same entity
+ISIC_0015551,IL_8209586,IP_7579167,official test,lesion_id=IL_8209586,eligible
+ISIC_0015558,IL_7907475,IP_1674599,official test,lesion_id=IL_7907475,eligible
+ISIC_0015569,IL_5639795,IP_4681402,official test,lesion_id=IL_5639795,known train/validation entity
+ISIC_0015570,IL_0992633,IP_6727616,official test,lesion_id=IL_0992633,known train/validation entity
+ISIC_0015578,IL_9748507,IP_2910667,official test,lesion_id=IL_9748507,known train/validation entity
+ISIC_0015583,IL_8084183,IP_2239257,official test,lesion_id=IL_8084183,known train/validation entity
+ISIC_0015587,IL_9888474,IP_6546807,official test,lesion_id=IL_9888474,known train/validation entity
+ISIC_0015596,IL_5155945,IP_0110402,official test,lesion_id=IL_5155945,eligible
+ISIC_0015602,IL_1132140,IP_2442737,official test,lesion_id=IL_1132140,known train/validation entity
+ISIC_0015606,IL_3758244,IP_8747638,official test,lesion_id=IL_3758244,eligible
+ISIC_0015613,IL_5970544,IP_2686459,official test,lesion_id=IL_5970544,eligible
+ISIC_0015621,IL_4587974,IP_5692649,official test,lesion_id=IL_4587974,known train/validation entity
+ISIC_0015629,IL_1022516,IP_9224993,official test,lesion_id=IL_1022516,known train/validation entity
+ISIC_0015633,IL_1346915,IP_9354765,official test,lesion_id=IL_1346915,eligible
+ISIC_0015635,IL_8755089,IP_8719699,official test,lesion_id=IL_8755089,known train/validation entity
+ISIC_0015637,IL_1798585,IP_1087114,official test,lesion_id=IL_4232285,known train/validation entity
+ISIC_0015642,IL_4232285,IP_1087114,official test,lesion_id=IL_4232285,known train/validation entity
+ISIC_0015970,,,official test,ISIC_0015970,unknown patient
+ISIC_0015977,,,official test,ISIC_0015977,unknown patient
+ISIC_0016010,,,official test,ISIC_0016010,unknown patient
+ISIC_0016020,,,official test,ISIC_0016020,unknown patient
+ISIC_0016021,,,official test,ISIC_0016021,unknown patient
+ISIC_0016039,,,official test,ISIC_0016039,unknown patient
+ISIC_0016047,,,official test,ISIC_0016047,unknown patient
+ISIC_0016067,,,official test,ISIC_0016067,unknown patient
+ISIC_0016186,,,official test,ISIC_0016186,unknown patient
+ISIC_0016197,,,official test,ISIC_0016197,unknown patient
+ISIC_0016199,,,official test,ISIC_0016199,unknown patient
+ISIC_0016211,,,official test,ISIC_0016211,unknown patient
+ISIC_0016274,,,official test,ISIC_0016274,unknown patient
+ISIC_0016318,,,official test,ISIC_0016318,unknown patient
+ISIC_0016344,,,official test,ISIC_0016344,unknown patient
+ISIC_0016363,,,official test,ISIC_0016363,unknown patient
+ISIC_0016364,,,official test,ISIC_0016364,unknown patient
+ISIC_0016438,,,official test,ISIC_0016438,unknown patient
+ISIC_0016524,,,official test,ISIC_0016524,unknown patient
+ISIC_0016575,,,official test,ISIC_0016575,unknown patient
+ISIC_0016663,,,official test,ISIC_0016663,unknown patient
+ISIC_0016716,,,official test,ISIC_0016716,unknown patient
+ISIC_0016726,,,official test,ISIC_0016726,unknown patient
+ISIC_0016736,,,official test,ISIC_0016736,unknown patient
+ISIC_0016837,,,official test,ISIC_0016837,unknown patient
+ISIC_0016844,,,official test,ISIC_0016844,unknown patient
+ISIC_0016911,,,official test,ISIC_0016911,unknown patient
+ISIC_0016963,,,official test,ISIC_0016963,unknown patient
+ISIC_0017026,,,official test,ISIC_0017026,unknown patient
+ISIC_0017036,,,official test,ISIC_0017036,unknown patient
+ISIC_0017069,,,official test,ISIC_0017069,unknown patient
+ISIC_0017073,,,official test,ISIC_0017073,unknown patient
+ISIC_0017201,,,official test,ISIC_0017201,unknown patient
+ISIC_0017259,,,official test,ISIC_0017259,unknown patient
+ISIC_0017264,,,official test,ISIC_0017264,unknown patient
+ISIC_0017268,,,official test,ISIC_0017268,unknown patient
+ISIC_0017289,,,official test,ISIC_0017289,unknown patient
+ISIC_0017292,,,official test,ISIC_0017292,unknown patient
+ISIC_0017348,,,official test,ISIC_0017348,unknown patient
+ISIC_0017350,,,official test,ISIC_0017350,unknown patient
+ISIC_0017355,,,official test,ISIC_0017355,unknown patient
+ISIC_0017385,,,official test,ISIC_0017385,unknown patient
+ISIC_0017389,,,official test,ISIC_0017389,unknown patient
+ISIC_0017392,,,official test,ISIC_0017392,unknown patient
+ISIC_0017406,,,official test,ISIC_0017406,unknown patient
+ISIC_0017409,,,official test,ISIC_0017409,unknown patient
+ISIC_0017411,,,official test,ISIC_0017411,unknown patient
+ISIC_0017412,,,official test,ISIC_0017412,unknown patient
+ISIC_0017413,,,official test,ISIC_0017413,unknown patient
+ISIC_0017414,,,official test,ISIC_0017414,unknown patient
+ISIC_0017415,,,official test,ISIC_0017415,unknown patient
+ISIC_0017422,,,official test,ISIC_0017422,unknown patient
+ISIC_0017427,,,official test,ISIC_0017427,unknown patient
+ISIC_0017428,,,official test,ISIC_0017428,unknown patient
+ISIC_0017431,,,official test,ISIC_0017431,unknown patient
+ISIC_0017432,,,official test,ISIC_0017432,unknown patient
+ISIC_0017433,,,official test,ISIC_0017433,unknown patient
+ISIC_0017434,,,official test,ISIC_0017434,unknown patient
+ISIC_0017436,,,official test,ISIC_0017436,unknown patient
+ISIC_0017443,,,official test,ISIC_0017443,unknown patient
+ISIC_0017444,,,official test,ISIC_0017444,unknown patient
+ISIC_0017448,,,official test,ISIC_0017448,unknown patient
+ISIC_0017449,,,official test,ISIC_0017449,unknown patient
+ISIC_0017451,,,official test,ISIC_0017451,unknown patient
+ISIC_0017453,,,official test,ISIC_0017453,unknown patient
+ISIC_0017455,,,official test,ISIC_0017455,unknown patient
+ISIC_0017464,,,official test,ISIC_0017464,unknown patient
+ISIC_0017465,,,official test,ISIC_0017465,unknown patient
+ISIC_0017469,,,official test,ISIC_0017469,unknown patient
+ISIC_0017479,,,official test,ISIC_0017479,unknown patient
+ISIC_0017483,,,official test,ISIC_0017483,unknown patient
+ISIC_0017485,,,official test,ISIC_0017485,unknown patient
+ISIC_0017486,,,official test,ISIC_0017486,unknown patient
+ISIC_0017675,,IP_9210114,official test,patient_id=IP_9210114,eligible
+ISIC_0017689,,IP_3559922,official test,patient_id=IP_3559922,eligible
+ISIC_0017693,,IP_3559922,official test,patient_id=IP_3559922,another image from same entity
+ISIC_0017704,,IP_7792539,official test,patient_id=IP_7792539,eligible
+ISIC_0017750,,IP_6048360,official test,patient_id=IP_6048360,known train/validation entity
+ISIC_0017775,,IP_6691695,official test,patient_id=IP_6691695,eligible
+ISIC_0017789,,IP_6196989,official test,patient_id=IP_6196989,eligible
+ISIC_0017793,,IP_2531166,official test,patient_id=IP_2531166,eligible
+ISIC_0017856,,IP_2965207,official test,patient_id=IP_2965207,eligible
+ISIC_0017883,,IP_1925553,official test,patient_id=IP_1925553,eligible
+ISIC_0017891,,IP_8991455,official test,patient_id=IP_8991455,eligible
+ISIC_0017919,,IP_2686336,official test,patient_id=IP_2686336,eligible
+ISIC_0017939,,IP_4763764,official test,patient_id=IP_4763764,eligible
+ISIC_0017951,,IP_5370468,official test,patient_id=IP_5370468,eligible
+ISIC_0017970,,IP_5472658,official test,patient_id=IP_5472658,another image from same entity
+ISIC_0017973,,IP_5472658,official test,patient_id=IP_5472658,eligible
+ISIC_0017987,,IP_5151803,official test,patient_id=IP_5151803,eligible
+ISIC_0017990,,IP_0719280,official test,patient_id=IP_0719280,eligible
+ISIC_0017993,,IP_0719280,official test,patient_id=IP_0719280,another image from same entity
+ISIC_0018039,,IP_5548413,official test,patient_id=IP_5548413,another image from same entity
+ISIC_0018040,,IP_5548413,official test,patient_id=IP_5548413,eligible
+ISIC_0018048,,IP_4092698,official test,patient_id=IP_4092698,eligible
+ISIC_0018058,,IP_8693804,official test,patient_id=IP_8693804,eligible
+ISIC_0018088,,IP_7593868,official test,patient_id=IP_7593868,another image from same entity
+ISIC_0018090,,IP_7593868,official test,patient_id=IP_7593868,eligible
+ISIC_0018108,,IP_1483067,official test,patient_id=IP_1483067,known train/validation entity
+ISIC_0018109,,IP_1483067,official test,patient_id=IP_1483067,known train/validation entity
+ISIC_0018126,,IP_7277174,official test,patient_id=IP_7277174,eligible
+ISIC_0018172,,IP_6024945,official test,patient_id=IP_6024945,eligible
+ISIC_0018184,,IP_6443145,official test,patient_id=IP_6443145,eligible
+ISIC_0018185,,IP_6443145,official test,patient_id=IP_6443145,another image from same entity
+ISIC_0018200,,IP_0326649,official test,patient_id=IP_0326649,eligible
+ISIC_0018209,,IP_6023619,official test,patient_id=IP_6023619,eligible
+ISIC_0018278,,IP_2440730,official test,patient_id=IP_2440730,eligible
+ISIC_0018286,,IP_2064383,official test,patient_id=IP_2064383,eligible
+ISIC_0018290,,IP_7093436,official test,patient_id=IP_7093436,eligible
+ISIC_0018297,,IP_0990775,official test,patient_id=IP_0990775,eligible
+ISIC_0018324,,IP_0156605,official test,patient_id=IP_0156605,another image from same entity
+ISIC_0018325,,IP_0156605,official test,patient_id=IP_0156605,eligible
+ISIC_0018336,,IP_9790774,official test,patient_id=IP_9790774,eligible
+ISIC_0018339,,IP_2305343,official test,patient_id=IP_2305343,eligible
+ISIC_0018345,,IP_5768109,official test,patient_id=IP_5768109,eligible
+ISIC_0018371,,IP_9354082,official test,patient_id=IP_9354082,known train/validation entity
+ISIC_0018377,,IP_9354082,official test,patient_id=IP_9354082,known train/validation entity
+ISIC_0018392,,IP_5089802,official test,patient_id=IP_5089802,eligible
+ISIC_0018405,,IP_5626966,official test,patient_id=IP_5626966,eligible
+ISIC_0018413,,IP_2854941,official test,patient_id=IP_2854941,another image from same entity
+ISIC_0018415,,IP_2854941,official test,patient_id=IP_2854941,eligible
+ISIC_0018424,,IP_2722392,official test,patient_id=IP_2722392,eligible
+ISIC_0018436,,IP_7857530,official test,patient_id=IP_7857530,eligible
+ISIC_0018484,,IP_2844087,official test,patient_id=IP_2844087,eligible
+ISIC_0018507,,IP_5117269,official test,patient_id=IP_5117269,eligible
+ISIC_0018527,,IP_9498588,official test,patient_id=IP_9498588,another image from same entity
+ISIC_0018535,,IP_9498588,official test,patient_id=IP_9498588,eligible
+ISIC_0018573,,IP_3205505,official test,patient_id=IP_3205505,eligible
+ISIC_0018580,,IP_0873124,official test,patient_id=IP_0873124,eligible
+ISIC_0018593,,IP_9062834,official test,patient_id=IP_9062834,eligible
+ISIC_0018602,,IP_6527063,official test,patient_id=IP_6527063,another image from same entity
+ISIC_0018603,,IP_6527063,official test,patient_id=IP_6527063,eligible
+ISIC_0018627,,IP_9686330,official test,patient_id=IP_9686330,eligible
+ISIC_0018633,,IP_9868994,official test,patient_id=IP_9868994,eligible
+ISIC_0018662,,IP_6425554,official test,patient_id=IP_6425554,eligible
+ISIC_0018677,,IP_4684988,official test,patient_id=IP_4684988,known train/validation entity
+ISIC_0018711,,IP_6770493,official test,patient_id=IP_6770493,eligible
+ISIC_0018727,,IP_1639246,official test,patient_id=IP_1639246,eligible
+ISIC_0018730,,IP_4497906,official test,patient_id=IP_4497906,eligible
+ISIC_0018734,,IP_4497906,official test,patient_id=IP_4497906,another image from same entity
+ISIC_0018738,,IP_4497906,official test,patient_id=IP_4497906,another image from same entity
+ISIC_0018744,,IP_3792793,official test,patient_id=IP_3792793,eligible
+ISIC_0018747,,IP_3792793,official test,patient_id=IP_3792793,another image from same entity
+ISIC_0018766,,IP_4655736,official test,patient_id=IP_4655736,eligible
+ISIC_0018774,,IP_6039534,official test,patient_id=IP_6039534,eligible
+ISIC_0018799,,IP_5480537,official test,patient_id=IP_5480537,eligible
+ISIC_0018819,,IP_1664440,official test,patient_id=IP_1664440,eligible
+ISIC_0018889,,IP_3798179,official test,patient_id=IP_3798179,eligible
+ISIC_0018917,,IP_2489934,official test,patient_id=IP_2489934,eligible
+ISIC_0018929,,IP_9243561,official test,patient_id=IP_9243561,eligible
+ISIC_0018941,,IP_9496441,official test,patient_id=IP_9496441,eligible
+ISIC_0018949,,IP_5909224,official test,patient_id=IP_5909224,eligible
+ISIC_0018960,,IP_1435603,official test,patient_id=IP_1435603,eligible
+ISIC_0018964,,IP_1435603,official test,patient_id=IP_1435603,another image from same entity
+ISIC_0018989,,IP_3186045,official test,patient_id=IP_3186045,eligible
+ISIC_0019016,,IP_8235543,official test,patient_id=IP_8235543,eligible
+ISIC_0019030,,IP_1448160,official test,patient_id=IP_1448160,eligible
+ISIC_0019062,,IP_2543031,official test,patient_id=IP_2543031,eligible
+ISIC_0019067,,IP_7504599,official test,patient_id=IP_7504599,eligible
+ISIC_0019088,,IP_5389092,official test,patient_id=IP_5389092,eligible
+ISIC_0019090,,IP_9292443,official test,patient_id=IP_9292443,eligible
+ISIC_0019092,,IP_2169971,official test,patient_id=IP_2169971,eligible
+ISIC_0019114,,IP_5485019,official test,patient_id=IP_5485019,eligible
+ISIC_0019127,,IP_7724786,official test,patient_id=IP_7724786,eligible
+ISIC_0019133,,IP_0668365,official test,patient_id=IP_0668365,eligible
+ISIC_0019135,,IP_0668365,official test,patient_id=IP_0668365,another image from same entity
+ISIC_0019143,,IP_0668365,official test,patient_id=IP_0668365,another image from same entity
+ISIC_0019148,,IP_7468020,official test,patient_id=IP_7468020,eligible
+ISIC_0019170,,IP_4287347,official test,patient_id=IP_4287347,another image from same entity
+ISIC_0019173,,IP_4287347,official test,patient_id=IP_4287347,eligible
+ISIC_0019178,,IP_6541384,official test,patient_id=IP_6541384,eligible
+ISIC_0019199,,IP_1922488,official test,patient_id=IP_1922488,another image from same entity
+ISIC_0019200,,IP_1922488,official test,patient_id=IP_1922488,eligible
+ISIC_0019204,,IP_1922488,official test,patient_id=IP_1922488,another image from same entity
+ISIC_0019228,,IP_1093699,official test,patient_id=IP_1093699,eligible
+ISIC_0019260,,IP_0832394,official test,patient_id=IP_0832394,eligible
+ISIC_0019281,,IP_5877724,official test,patient_id=IP_5877724,eligible
+ISIC_0019303,,IP_2056799,official test,patient_id=IP_2056799,known train/validation entity
+ISIC_0019307,,IP_2056799,official test,patient_id=IP_2056799,known train/validation entity
+ISIC_0019312,,IP_9509536,official test,patient_id=IP_9509536,another image from same entity
+ISIC_0019313,,IP_9509536,official test,patient_id=IP_9509536,eligible
+ISIC_0019315,,IP_9509536,official test,patient_id=IP_9509536,another image from same entity
+ISIC_0019320,,IP_9509536,official test,patient_id=IP_9509536,another image from same entity
+ISIC_0019324,,IP_5488797,official test,patient_id=IP_5488797,another image from same entity
+ISIC_0019326,,IP_5488797,official test,patient_id=IP_5488797,eligible
+ISIC_0019335,,IP_1185654,official test,patient_id=IP_1185654,known train/validation entity
+ISIC_0019354,,IP_9062428,official test,patient_id=IP_9062428,eligible
+ISIC_0019364,,IP_9618411,official test,patient_id=IP_9618411,eligible
+ISIC_0019366,,IP_9618411,official test,patient_id=IP_9618411,another image from same entity
+ISIC_0019380,,IP_1141505,official test,patient_id=IP_1141505,eligible
+ISIC_0019385,,IP_5466723,official test,patient_id=IP_5466723,eligible
+ISIC_0019423,,IP_7568434,official test,patient_id=IP_7568434,eligible
+ISIC_0019424,,IP_7568434,official test,patient_id=IP_7568434,another image from same entity
+ISIC_0019432,,IP_3770035,official test,patient_id=IP_3770035,eligible
+ISIC_0019453,,IP_2480783,official test,patient_id=IP_2480783,eligible
+ISIC_0019463,,IP_8107118,official test,patient_id=IP_8107118,eligible
+ISIC_0019481,,IP_2509590,official test,patient_id=IP_2509590,eligible
+ISIC_0019512,,IP_8001272,official test,patient_id=IP_8001272,eligible
+ISIC_0019519,,IP_4718442,official test,patient_id=IP_4718442,eligible
+ISIC_0019528,,IP_7101405,official test,patient_id=IP_7101405,another image from same entity
+ISIC_0019529,,IP_7101405,official test,patient_id=IP_7101405,eligible
+ISIC_0019531,,IP_7101405,official test,patient_id=IP_7101405,another image from same entity
+ISIC_0019532,,IP_7101405,official test,patient_id=IP_7101405,another image from same entity
+ISIC_0019540,,IP_5609128,official test,patient_id=IP_5609128,another image from same entity
+ISIC_0019544,,IP_5609128,official test,patient_id=IP_5609128,another image from same entity
+ISIC_0019545,,IP_5609128,official test,patient_id=IP_5609128,eligible
+ISIC_0019609,,IP_1510947,official test,patient_id=IP_1510947,eligible
+ISIC_0019627,,IP_8044466,official test,patient_id=IP_8044466,another image from same entity
+ISIC_0019628,,IP_8044466,official test,patient_id=IP_8044466,eligible
+ISIC_0019638,,IP_6549694,official test,patient_id=IP_6549694,eligible
+ISIC_0019664,,IP_3530332,official test,patient_id=IP_3530332,eligible
+ISIC_0019669,,IP_9425655,official test,patient_id=IP_9425655,eligible
+ISIC_0019675,,IP_6686973,official test,patient_id=IP_6686973,eligible
+ISIC_0019678,,IP_6686973,official test,patient_id=IP_6686973,another image from same entity
+ISIC_0019695,,IP_9110949,official test,patient_id=IP_9110949,eligible
+ISIC_0019696,,IP_9110949,official test,patient_id=IP_9110949,another image from same entity
+ISIC_0019703,,IP_9110949,official test,patient_id=IP_9110949,another image from same entity
+ISIC_0019733,,IP_5854956,official test,patient_id=IP_5854956,eligible
+ISIC_0019736,,IP_1755636,official test,patient_id=IP_1755636,eligible
+ISIC_0019747,,IP_5083567,official test,patient_id=IP_5083567,eligible
+ISIC_0019816,,IP_4174034,official test,patient_id=IP_4174034,eligible
+ISIC_0019870,,IP_9142811,official test,patient_id=IP_9142811,eligible
+ISIC_0019880,,IP_7991027,official test,patient_id=IP_7991027,known train/validation entity
+ISIC_0019902,,IP_9689421,official test,patient_id=IP_9689421,another image from same entity
+ISIC_0019903,,IP_9689421,official test,patient_id=IP_9689421,eligible
+ISIC_0019910,,IP_1374444,official test,patient_id=IP_1374444,another image from same entity
+ISIC_0019911,,IP_1374444,official test,patient_id=IP_1374444,eligible
+ISIC_0019935,,IP_6965011,official test,patient_id=IP_6965011,eligible
+ISIC_0019964,,IP_8717952,official test,patient_id=IP_8717952,eligible
+ISIC_0019970,,IP_7559358,official test,patient_id=IP_7559358,another image from same entity
+ISIC_0019981,,IP_7559358,official test,patient_id=IP_7559358,eligible
+ISIC_0019989,,IP_8601908,official test,patient_id=IP_8601908,another image from same entity
+ISIC_0019992,,IP_8601908,official test,patient_id=IP_8601908,eligible
+ISIC_0020004,,IP_0491135,official test,patient_id=IP_0491135,eligible
+ISIC_0020005,,IP_2758299,official test,patient_id=IP_2758299,another image from same entity
+ISIC_0020009,,IP_2758299,official test,patient_id=IP_2758299,eligible
+ISIC_0020081,,IP_5802343,official test,patient_id=IP_5802343,another image from same entity
+ISIC_0020085,,IP_5802343,official test,patient_id=IP_5802343,eligible
+ISIC_0020124,,IP_9677281,official test,patient_id=IP_9677281,eligible
+ISIC_0020135,,IP_8614968,official test,patient_id=IP_8614968,another image from same entity
+ISIC_0020137,,IP_8614968,official test,patient_id=IP_8614968,eligible
+ISIC_0020150,,IP_2222685,official test,patient_id=IP_2222685,eligible
+ISIC_0020154,,IP_8940939,official test,patient_id=IP_8940939,eligible
+ISIC_0020166,,IP_1168439,official test,patient_id=IP_1168439,eligible
+ISIC_0020185,,IP_2479056,official test,patient_id=IP_2479056,eligible
+ISIC_0020226,,IP_5291445,official test,patient_id=IP_5291445,eligible
+ISIC_0020235,,IP_2344309,official test,patient_id=IP_2344309,known train/validation entity
+ISIC_0020286,,IP_6140829,official test,patient_id=IP_6140829,eligible
+ISIC_0020300,,IP_4713077,official test,patient_id=IP_4713077,another image from same entity
+ISIC_0020307,,IP_4713077,official test,patient_id=IP_4713077,eligible
+ISIC_0020318,,IP_6185364,official test,patient_id=IP_6185364,eligible
+ISIC_0020327,,IP_2332232,official test,patient_id=IP_2332232,eligible
+ISIC_0020334,,IP_5564440,official test,patient_id=IP_5564440,eligible
+ISIC_0020353,,IP_7194570,official test,patient_id=IP_7194570,eligible
+ISIC_0020359,,IP_2176770,official test,patient_id=IP_2176770,eligible
+ISIC_0020360,,IP_2176770,official test,patient_id=IP_2176770,another image from same entity
+ISIC_0020366,,IP_5567687,official test,patient_id=IP_5567687,another image from same entity
+ISIC_0020372,,IP_5567687,official test,patient_id=IP_5567687,another image from same entity
+ISIC_0020373,,IP_5567687,official test,patient_id=IP_5567687,eligible
+ISIC_0020409,,IP_9801665,official test,patient_id=IP_9801665,known train/validation entity
+ISIC_0020420,,IP_9801665,official test,patient_id=IP_9801665,known train/validation entity
+ISIC_0020443,,IP_1416987,official test,patient_id=IP_1416987,eligible
+ISIC_0020454,,IP_9175617,official test,patient_id=IP_9175617,eligible
+ISIC_0020468,,IP_3597809,official test,patient_id=IP_3597809,eligible
+ISIC_0020479,,IP_3504771,official test,patient_id=IP_3504771,eligible
+ISIC_0020491,,IP_6711165,official test,patient_id=IP_6711165,eligible
+ISIC_0020500,,IP_9608141,official test,patient_id=IP_9608141,eligible
+ISIC_0020507,,IP_7651265,official test,patient_id=IP_7651265,eligible
+ISIC_0020508,,IP_7651265,official test,patient_id=IP_7651265,another image from same entity
+ISIC_0020531,,IP_6687108,official test,patient_id=IP_6687108,eligible
+ISIC_0020540,,IP_0644269,official test,patient_id=IP_0644269,eligible
+ISIC_0020548,,IP_5715193,official test,patient_id=IP_5715193,another image from same entity
+ISIC_0020549,,IP_5715193,official test,patient_id=IP_5715193,another image from same entity
+ISIC_0020550,,IP_5715193,official test,patient_id=IP_5715193,eligible
+ISIC_0020563,,IP_2690615,official test,patient_id=IP_2690615,eligible
+ISIC_0020569,,IP_2690615,official test,patient_id=IP_2690615,another image from same entity
+ISIC_0020598,,IP_9727085,official test,patient_id=IP_9727085,eligible
+ISIC_0020601,,IP_9727085,official test,patient_id=IP_9727085,another image from same entity
+ISIC_0020608,,IP_6608680,official test,patient_id=IP_6608680,eligible
+ISIC_0020613,,IP_6608680,official test,patient_id=IP_6608680,another image from same entity
+ISIC_0020619,,IP_7775119,official test,patient_id=IP_7775119,eligible
+ISIC_0020620,,IP_7775119,official test,patient_id=IP_7775119,another image from same entity
+ISIC_0020626,,IP_7775119,official test,patient_id=IP_7775119,another image from same entity
+ISIC_0020632,,IP_5722660,official test,patient_id=IP_5722660,eligible
+ISIC_0020640,,IP_5722660,official test,patient_id=IP_5722660,another image from same entity
+ISIC_0020661,,IP_9254810,official test,patient_id=IP_9254810,eligible
+ISIC_0020663,,IP_9254810,official test,patient_id=IP_9254810,another image from same entity
+ISIC_0020667,,IP_9254810,official test,patient_id=IP_9254810,another image from same entity
+ISIC_0020683,,IP_3790774,official test,patient_id=IP_3790774,eligible
+ISIC_0020714,,IP_9968550,official test,patient_id=IP_9968550,eligible
+ISIC_0020737,,IP_6029790,official test,patient_id=IP_6029790,eligible
+ISIC_0020743,,IP_6029790,official test,patient_id=IP_6029790,another image from same entity
+ISIC_0020761,,IP_2278553,official test,patient_id=IP_2278553,eligible
+ISIC_0020764,,IP_2278553,official test,patient_id=IP_2278553,another image from same entity
+ISIC_0020798,,IP_6080623,official test,patient_id=IP_6080623,eligible
+ISIC_0020803,,IP_6274088,official test,patient_id=IP_6274088,eligible
+ISIC_0020840,,IP_8547578,official test,patient_id=IP_8547578,eligible
+ISIC_0020849,,IP_2538515,official test,patient_id=IP_2538515,eligible
+ISIC_0020860,,IP_5906360,official test,patient_id=IP_5906360,known train/validation entity
+ISIC_0020865,,IP_5906360,official test,patient_id=IP_5906360,known train/validation entity
+ISIC_0020879,,IP_8670223,official test,patient_id=IP_8670223,eligible
+ISIC_0020888,,IP_9903229,official test,patient_id=IP_9903229,eligible
+ISIC_0020895,,IP_5903920,official test,patient_id=IP_5903920,known train/validation entity
+ISIC_0020896,,IP_5903920,official test,patient_id=IP_5903920,known train/validation entity
+ISIC_0020921,,IP_6690821,official test,patient_id=IP_6690821,eligible
+ISIC_0020930,,IP_6418604,official test,patient_id=IP_6418604,eligible
+ISIC_0020935,,IP_1042581,official test,patient_id=IP_1042581,eligible
+ISIC_0020951,,IP_1670350,official test,patient_id=IP_1670350,known train/validation entity
+ISIC_0020962,,IP_7859055,official test,patient_id=IP_7859055,eligible
+ISIC_0020972,,IP_3417066,official test,patient_id=IP_3417066,eligible
+ISIC_0020974,,IP_3417066,official test,patient_id=IP_3417066,another image from same entity
+ISIC_0020987,,IP_0202761,official test,patient_id=IP_0202761,eligible
+ISIC_0021008,,IP_4546189,official test,patient_id=IP_4546189,another image from same entity
+ISIC_0021010,,IP_4546189,official test,patient_id=IP_4546189,eligible
+ISIC_0021035,,IP_4795959,official test,patient_id=IP_4795959,known train/validation entity
+ISIC_0021036,,IP_4795959,official test,patient_id=IP_4795959,known train/validation entity
+ISIC_0021050,,IP_2002508,official test,patient_id=IP_2002508,another image from same entity
+ISIC_0021051,,IP_2002508,official test,patient_id=IP_2002508,eligible
+ISIC_0021054,,IP_7856380,official test,patient_id=IP_7856380,eligible
+ISIC_0021070,,IP_3168027,official test,patient_id=IP_3168027,another image from same entity
+ISIC_0021092,,IP_3168027,official test,patient_id=IP_3168027,eligible
+ISIC_0021103,,IP_3168027,official test,patient_id=IP_3168027,another image from same entity
+ISIC_0021112,,IP_0162423,official test,patient_id=IP_0162423,another image from same entity
+ISIC_0021114,,IP_3168027,official test,patient_id=IP_3168027,another image from same entity
+ISIC_0021115,,IP_0162423,official test,patient_id=IP_0162423,eligible
+ISIC_0021121,,IP_0410706,official test,patient_id=IP_0410706,eligible
+ISIC_0021147,,IP_8613599,official test,patient_id=IP_8613599,eligible
+ISIC_0021156,,IP_8977992,official test,patient_id=IP_8977992,known train/validation entity
+ISIC_0021157,,IP_8977992,official test,patient_id=IP_8977992,known train/validation entity
+ISIC_0021160,,IP_8977992,official test,patient_id=IP_8977992,known train/validation entity
+ISIC_0021170,,IP_0814350,official test,patient_id=IP_0814350,eligible
+ISIC_0021187,,IP_0152387,official test,patient_id=IP_0152387,eligible
+ISIC_0021195,,IP_6467110,official test,patient_id=IP_6467110,eligible
+ISIC_0021196,,IP_6467110,official test,patient_id=IP_6467110,another image from same entity
+ISIC_0021201,,IP_9643949,official test,patient_id=IP_9643949,known train/validation entity
+ISIC_0021210,,IP_5994967,official test,patient_id=IP_5994967,eligible
+ISIC_0021225,,IP_8704369,official test,patient_id=IP_8704369,eligible
+ISIC_0021226,,IP_8704369,official test,patient_id=IP_8704369,another image from same entity
+ISIC_0021227,,IP_0816494,official test,patient_id=IP_0816494,eligible
+ISIC_0021245,,IP_2429242,official test,patient_id=IP_2429242,eligible
+ISIC_0021260,,IP_4892700,official test,patient_id=IP_4892700,eligible
+ISIC_0021263,,IP_4892700,official test,patient_id=IP_4892700,another image from same entity
+ISIC_0021270,,IP_4661945,official test,patient_id=IP_4661945,another image from same entity
+ISIC_0021278,,IP_6306913,official test,patient_id=IP_6306913,eligible
+ISIC_0021313,,IP_9851786,official test,patient_id=IP_9851786,eligible
+ISIC_0021319,,IP_7563542,official test,patient_id=IP_7563542,eligible
+ISIC_0021333,,IP_1690302,official test,patient_id=IP_1690302,eligible
+ISIC_0021342,,IP_1958891,official test,patient_id=IP_1958891,eligible
+ISIC_0021347,,IP_2955405,official test,patient_id=IP_2955405,eligible
+ISIC_0021354,,IP_4661945,official test,patient_id=IP_4661945,eligible
+ISIC_0021374,,IP_4600101,official test,patient_id=IP_4600101,eligible
+ISIC_0021379,,IP_3642583,official test,patient_id=IP_3642583,another image from same entity
+ISIC_0021380,,IP_3642583,official test,patient_id=IP_3642583,eligible
+ISIC_0021406,,IP_4600101,official test,patient_id=IP_4600101,another image from same entity
+ISIC_0021407,,IP_5696403,official test,patient_id=IP_5696403,eligible
+ISIC_0021440,,IP_2228007,official test,patient_id=IP_2228007,eligible
+ISIC_0021447,,IP_7696498,official test,patient_id=IP_7696498,known train/validation entity
+ISIC_0021451,,IP_7696498,official test,patient_id=IP_7696498,known train/validation entity
+ISIC_0021452,,IP_7696498,official test,patient_id=IP_7696498,known train/validation entity
+ISIC_0021453,,IP_0618574,official test,patient_id=IP_0618574,eligible
+ISIC_0021480,,IP_0152871,official test,patient_id=IP_0152871,eligible
+ISIC_0021494,,IP_3570623,official test,patient_id=IP_3570623,eligible
+ISIC_0021506,,IP_8103568,official test,patient_id=IP_8103568,known train/validation entity
+ISIC_0021550,,IP_4190417,official test,patient_id=IP_4190417,eligible
+ISIC_0021551,,IP_3238432,official test,patient_id=IP_3238432,another image from same entity
+ISIC_0021554,,IP_3238432,official test,patient_id=IP_3238432,eligible
+ISIC_0021558,,IP_6589897,official test,patient_id=IP_6589897,eligible
+ISIC_0021559,,IP_6589897,official test,patient_id=IP_6589897,another image from same entity
+ISIC_0021570,,IP_1944389,official test,patient_id=IP_1944389,eligible
+ISIC_0021573,,IP_5742756,official test,patient_id=IP_5742756,eligible
+ISIC_0021579,,IP_2460769,official test,patient_id=IP_2460769,eligible
+ISIC_0021583,,IP_7719949,official test,patient_id=IP_7719949,another image from same entity
+ISIC_0021584,,IP_7719949,official test,patient_id=IP_7719949,eligible
+ISIC_0021591,,IP_1414780,official test,patient_id=IP_1414780,eligible
+ISIC_0021593,,IP_1414780,official test,patient_id=IP_1414780,another image from same entity
+ISIC_0021596,,IP_4588169,official test,patient_id=IP_4588169,eligible
+ISIC_0021601,,IP_2750423,official test,patient_id=IP_2750423,eligible
+ISIC_0021604,,IP_9021851,official test,patient_id=IP_9021851,eligible
+ISIC_0021615,,IP_5337294,official test,patient_id=IP_5337294,eligible
+ISIC_0021616,,IP_0003947,official test,patient_id=IP_0003947,another image from same entity
+ISIC_0021618,,IP_0003947,official test,patient_id=IP_0003947,eligible
+ISIC_0021622,,IP_5219616,official test,patient_id=IP_5219616,eligible
+ISIC_0021625,,IP_4278683,official test,patient_id=IP_4278683,eligible
+ISIC_0021647,,IP_6493615,official test,patient_id=IP_6493615,eligible
+ISIC_0021648,,IP_6493615,official test,patient_id=IP_6493615,another image from same entity
+ISIC_0021659,,IP_6999713,official test,patient_id=IP_6999713,eligible
+ISIC_0021688,,IP_0993651,official test,patient_id=IP_0993651,eligible
+ISIC_0021701,,IP_0166961,official test,patient_id=IP_0166961,eligible
+ISIC_0021711,,IP_6710314,official test,patient_id=IP_6710314,known train/validation entity
+ISIC_0021734,,IP_5205140,official test,patient_id=IP_5205140,eligible
+ISIC_0021738,,IP_1712400,official test,patient_id=IP_1712400,eligible
+ISIC_0021751,,IP_4155835,official test,patient_id=IP_4155835,eligible
+ISIC_0021753,,IP_1484618,official test,patient_id=IP_1484618,eligible
+ISIC_0021765,,IP_0372518,official test,patient_id=IP_0372518,eligible
+ISIC_0021770,,IP_8153070,official test,patient_id=IP_8153070,another image from same entity
+ISIC_0021777,,IP_7256454,official test,patient_id=IP_7256454,eligible
+ISIC_0021780,,IP_8153070,official test,patient_id=IP_8153070,another image from same entity
+ISIC_0021786,,IP_8153070,official test,patient_id=IP_8153070,eligible
+ISIC_0021790,,IP_4727303,official test,patient_id=IP_4727303,eligible
+ISIC_0021791,,IP_4727303,official test,patient_id=IP_4727303,another image from same entity
+ISIC_0021796,,IP_5609035,official test,patient_id=IP_5609035,eligible
+ISIC_0021798,,IP_5609035,official test,patient_id=IP_5609035,another image from same entity
+ISIC_0021800,,IP_3355940,official test,patient_id=IP_3355940,eligible
+ISIC_0021826,,IP_4862221,official test,patient_id=IP_4862221,eligible
+ISIC_0021832,,IP_1851487,official test,patient_id=IP_1851487,another image from same entity
+ISIC_0021833,,IP_1851487,official test,patient_id=IP_1851487,eligible
+ISIC_0021837,,IP_3337344,official test,patient_id=IP_3337344,eligible
+ISIC_0021845,,IP_9318788,official test,patient_id=IP_9318788,eligible
+ISIC_0021873,,IP_9457235,official test,patient_id=IP_9457235,another image from same entity
+ISIC_0021874,,IP_9457235,official test,patient_id=IP_9457235,eligible
+ISIC_0021893,,IP_1857116,official test,patient_id=IP_1857116,eligible
+ISIC_0021902,,IP_5895991,official test,patient_id=IP_5895991,known train/validation entity
+ISIC_0021910,,IP_6628786,official test,patient_id=IP_6628786,eligible
+ISIC_0021921,,IP_0125984,official test,patient_id=IP_0125984,eligible
+ISIC_0021930,,IP_4890446,official test,patient_id=IP_4890446,another image from same entity
+ISIC_0021932,,IP_4890446,official test,patient_id=IP_4890446,eligible
+ISIC_0021936,,IP_6847967,official test,patient_id=IP_6847967,eligible
+ISIC_0021940,,IP_6941577,official test,patient_id=IP_6941577,eligible
+ISIC_0021952,,IP_0729009,official test,patient_id=IP_0729009,eligible
+ISIC_0021953,,IP_0729009,official test,patient_id=IP_0729009,another image from same entity
+ISIC_0021955,,IP_0729009,official test,patient_id=IP_0729009,another image from same entity
+ISIC_0021956,,IP_0089577,official test,patient_id=IP_0089577,eligible
+ISIC_0021959,,IP_3171788,official test,patient_id=IP_3171788,eligible
+ISIC_0021973,,IP_0715697,official test,patient_id=IP_0715697,eligible
+ISIC_0021987,,IP_6782811,official test,patient_id=IP_6782811,known train/validation entity
+ISIC_0021988,,IP_6782811,official test,patient_id=IP_6782811,known train/validation entity
+ISIC_0021999,,IP_0795392,official test,patient_id=IP_0795392,eligible
+ISIC_0022006,,IP_6981200,official test,patient_id=IP_6981200,eligible
+ISIC_0022007,,IP_6981200,official test,patient_id=IP_6981200,another image from same entity
+ISIC_0022009,,IP_1900562,official test,patient_id=IP_1900562,eligible
+ISIC_0022015,,IP_0890988,official test,patient_id=IP_0890988,eligible
+ISIC_0022025,,IP_2809240,official test,patient_id=IP_2809240,known train/validation entity
+ISIC_0022028,,IP_2809240,official test,patient_id=IP_2809240,known train/validation entity
+ISIC_0022041,,IP_7278963,official test,patient_id=IP_7278963,known train/validation entity
+ISIC_0022043,,IP_7278963,official test,patient_id=IP_7278963,known train/validation entity
+ISIC_0022044,,IP_7278963,official test,patient_id=IP_7278963,known train/validation entity
+ISIC_0022073,,IP_9304528,official test,patient_id=IP_9304528,eligible
+ISIC_0022108,,IP_3590939,official test,patient_id=IP_3590939,eligible
+ISIC_0022149,,IP_7932282,official test,patient_id=IP_7932282,known train/validation entity
+ISIC_0022160,,IP_3559793,official test,patient_id=IP_3559793,eligible
+ISIC_0022186,,IP_8740619,official test,patient_id=IP_8740619,eligible
+ISIC_0022191,,IP_8740619,official test,patient_id=IP_8740619,another image from same entity
+ISIC_0022203,,IP_5150288,official test,patient_id=IP_5150288,known train/validation entity
+ISIC_0022208,,IP_3156222,official test,patient_id=IP_3156222,another image from same entity
+ISIC_0022210,,IP_3156222,official test,patient_id=IP_3156222,another image from same entity
+ISIC_0022213,,IP_3156222,official test,patient_id=IP_3156222,eligible
+ISIC_0022215,,IP_3156222,official test,patient_id=IP_3156222,another image from same entity
+ISIC_0022217,,IP_3156222,official test,patient_id=IP_3156222,another image from same entity
+ISIC_0022219,,IP_7464767,official test,patient_id=IP_7464767,known train/validation entity
+ISIC_0022220,,IP_7464767,official test,patient_id=IP_7464767,known train/validation entity
+ISIC_0022231,,IP_5305440,official test,patient_id=IP_5305440,eligible
+ISIC_0022245,,IP_2266056,official test,patient_id=IP_2266056,eligible
+ISIC_0022247,,IP_4468672,official test,patient_id=IP_4468672,eligible
+ISIC_0022254,,IP_2266056,official test,patient_id=IP_2266056,another image from same entity
+ISIC_0022257,,IP_0652915,official test,patient_id=IP_0652915,eligible
+ISIC_0022261,,IP_3379796,official test,patient_id=IP_3379796,eligible
+ISIC_0022274,,IP_0768275,official test,patient_id=IP_0768275,eligible
+ISIC_0022288,,IP_6398099,official test,patient_id=IP_6398099,another image from same entity
+ISIC_0022289,,IP_6398099,official test,patient_id=IP_6398099,eligible
+ISIC_0022308,,IP_1748267,official test,patient_id=IP_1748267,eligible
+ISIC_0022313,,IP_9619493,official test,patient_id=IP_9619493,another image from same entity
+ISIC_0022317,,IP_9619493,official test,patient_id=IP_9619493,eligible
+ISIC_0022329,,IP_8481777,official test,patient_id=IP_8481777,eligible
+ISIC_0022330,,IP_8481777,official test,patient_id=IP_8481777,another image from same entity
+ISIC_0022335,,IP_4164822,official test,patient_id=IP_4164822,eligible
+ISIC_0022342,,IP_0407438,official test,patient_id=IP_0407438,eligible
+ISIC_0022367,,IP_8615047,official test,patient_id=IP_8615047,eligible
+ISIC_0022381,,IP_1512382,official test,patient_id=IP_1512382,eligible
+ISIC_0022395,,IP_6263435,official test,patient_id=IP_6263435,eligible
+ISIC_0022399,,IP_3761605,official test,patient_id=IP_3761605,eligible
+ISIC_0022436,,IP_5186217,official test,patient_id=IP_5186217,eligible
+ISIC_0022444,,IP_8568767,official test,patient_id=IP_8568767,eligible
+ISIC_0022457,,IP_3313487,official test,patient_id=IP_3313487,eligible
+ISIC_0022540,,IP_7500838,official test,patient_id=IP_7500838,another image from same entity
+ISIC_0022546,,IP_0620745,official test,patient_id=IP_0620745,eligible
+ISIC_0022550,,IP_2615727,official test,patient_id=IP_2615727,eligible
+ISIC_0022551,,IP_7500838,official test,patient_id=IP_7500838,eligible
+ISIC_0022552,,IP_2615727,official test,patient_id=IP_2615727,another image from same entity
+ISIC_0022558,,IP_5292047,official test,patient_id=IP_5292047,eligible
+ISIC_0022570,,IP_2048981,official test,patient_id=IP_2048981,eligible
+ISIC_0022571,,IP_2048981,official test,patient_id=IP_2048981,another image from same entity
+ISIC_0022572,,IP_2048981,official test,patient_id=IP_2048981,another image from same entity
+ISIC_0022574,,IP_2048981,official test,patient_id=IP_2048981,another image from same entity
+ISIC_0022580,,IP_9558045,official test,patient_id=IP_9558045,eligible
+ISIC_0022588,,IP_2842635,official test,patient_id=IP_2842635,eligible
+ISIC_0022591,,IP_2842635,official test,patient_id=IP_2842635,another image from same entity
+ISIC_0022623,,IP_9601804,official test,patient_id=IP_9601804,eligible
+ISIC_0022649,,IP_9068945,official test,patient_id=IP_9068945,another image from same entity
+ISIC_0022650,,IP_9068945,official test,patient_id=IP_9068945,eligible
+ISIC_0022659,,IP_3762651,official test,patient_id=IP_3762651,eligible
+ISIC_0022662,,IP_5801453,official test,patient_id=IP_5801453,eligible
+ISIC_0022663,,IP_5801453,official test,patient_id=IP_5801453,another image from same entity
+ISIC_0022678,,IP_4364065,official test,patient_id=IP_4364065,eligible
+ISIC_0022730,,IP_1280327,official test,patient_id=IP_1280327,eligible
+ISIC_0022732,,IP_1280327,official test,patient_id=IP_1280327,another image from same entity
+ISIC_0022733,,IP_1280327,official test,patient_id=IP_1280327,another image from same entity
+ISIC_0022735,,IP_3768420,official test,patient_id=IP_3768420,another image from same entity
+ISIC_0022736,,IP_3768420,official test,patient_id=IP_3768420,another image from same entity
+ISIC_0022741,,IP_3768420,official test,patient_id=IP_3768420,another image from same entity
+ISIC_0022742,,IP_3768420,official test,patient_id=IP_3768420,eligible
+ISIC_0022776,,IP_7232286,official test,patient_id=IP_7232286,eligible
+ISIC_0022781,,IP_7232286,official test,patient_id=IP_7232286,another image from same entity
+ISIC_0022787,,IP_7191672,official test,patient_id=IP_7191672,eligible
+ISIC_0022819,,IP_7799662,official test,patient_id=IP_7799662,another image from same entity
+ISIC_0022820,,IP_7799662,official test,patient_id=IP_7799662,eligible
+ISIC_0022828,,IP_3414815,official test,patient_id=IP_3414815,eligible
+ISIC_0022844,,IP_1564065,official test,patient_id=IP_1564065,eligible
+ISIC_0022845,,IP_1564065,official test,patient_id=IP_1564065,another image from same entity
+ISIC_0022849,,IP_1564065,official test,patient_id=IP_1564065,another image from same entity
+ISIC_0022851,,IP_1564065,official test,patient_id=IP_1564065,another image from same entity
+ISIC_0022856,,IP_6003676,official test,patient_id=IP_6003676,eligible
+ISIC_0022857,,IP_6003676,official test,patient_id=IP_6003676,another image from same entity
+ISIC_0022917,,IP_5540824,official test,patient_id=IP_5540824,eligible
+ISIC_0022928,,IP_2568509,official test,patient_id=IP_2568509,eligible
+ISIC_0022950,,IP_2568509,official test,patient_id=IP_2568509,another image from same entity
+ISIC_0023013,,IP_0138242,official test,patient_id=IP_0138242,eligible
+ISIC_0023029,,IP_1159951,official test,patient_id=IP_1159951,eligible
+ISIC_0023056,,IP_0126628,official test,patient_id=IP_0126628,eligible
+ISIC_0023090,,IP_7563633,official test,patient_id=IP_7563633,eligible
+ISIC_0023101,,IP_7563633,official test,patient_id=IP_7563633,another image from same entity
+ISIC_0023118,,IP_8084551,official test,patient_id=IP_8084551,eligible
+ISIC_0023121,,IP_5310750,official test,patient_id=IP_5310750,eligible
+ISIC_0023128,,IP_8751288,official test,patient_id=IP_8751288,eligible
+ISIC_0023135,,IP_6626074,official test,patient_id=IP_6626074,eligible
+ISIC_0023145,,IP_9586396,official test,patient_id=IP_9586396,eligible
+ISIC_0023156,,IP_2822924,official test,patient_id=IP_2822924,eligible
+ISIC_0023158,,IP_2822924,official test,patient_id=IP_2822924,another image from same entity
+ISIC_0023159,,IP_9586396,official test,patient_id=IP_9586396,another image from same entity
+ISIC_0023164,,IP_7847558,official test,patient_id=IP_7847558,eligible
+ISIC_0023199,,IP_6349595,official test,patient_id=IP_6349595,another image from same entity
+ISIC_0023201,,IP_6349595,official test,patient_id=IP_6349595,another image from same entity
+ISIC_0023202,,IP_6349595,official test,patient_id=IP_6349595,another image from same entity
+ISIC_0023203,,IP_6349595,official test,patient_id=IP_6349595,another image from same entity
+ISIC_0023205,,IP_6349595,official test,patient_id=IP_6349595,eligible
+ISIC_0023207,,IP_0711919,official test,patient_id=IP_0711919,eligible
+ISIC_0023211,,IP_2359603,official test,patient_id=IP_2359603,eligible
+ISIC_0023221,,IP_2597998,official test,patient_id=IP_2597998,another image from same entity
+ISIC_0023226,,IP_2597998,official test,patient_id=IP_2597998,eligible
+ISIC_0023232,,IP_8957904,official test,patient_id=IP_8957904,another image from same entity
+ISIC_0023235,,IP_8957904,official test,patient_id=IP_8957904,eligible
+ISIC_0023257,,IP_4382893,official test,patient_id=IP_4382893,another image from same entity
+ISIC_0023258,,IP_4382893,official test,patient_id=IP_4382893,eligible
+ISIC_0023261,,IP_8443092,official test,patient_id=IP_8443092,eligible
+ISIC_0023264,,IP_9057691,official test,patient_id=IP_9057691,another image from same entity
+ISIC_0023269,,IP_9057691,official test,patient_id=IP_9057691,another image from same entity
+ISIC_0023274,,IP_5545593,official test,patient_id=IP_5545593,eligible
+ISIC_0023275,,IP_9057691,official test,patient_id=IP_9057691,another image from same entity
+ISIC_0023283,,IP_9057691,official test,patient_id=IP_9057691,eligible
+ISIC_0023298,,IP_5985699,official test,patient_id=IP_5985699,another image from same entity
+ISIC_0023300,,IP_5985699,official test,patient_id=IP_5985699,another image from same entity
+ISIC_0023301,,IP_5985699,official test,patient_id=IP_5985699,eligible
+ISIC_0023306,,IP_5985699,official test,patient_id=IP_5985699,another image from same entity
+ISIC_0023309,,IP_5985699,official test,patient_id=IP_5985699,another image from same entity
+ISIC_0023316,,IP_5985699,official test,patient_id=IP_5985699,another image from same entity
+ISIC_0023321,,IP_5985699,official test,patient_id=IP_5985699,another image from same entity
+ISIC_0023322,,IP_5985699,official test,patient_id=IP_5985699,another image from same entity
+ISIC_0023323,,IP_5985699,official test,patient_id=IP_5985699,another image from same entity
+ISIC_0023343,,IP_4432330,official test,patient_id=IP_4432330,another image from same entity
+ISIC_0023346,,IP_4432330,official test,patient_id=IP_4432330,another image from same entity
+ISIC_0023356,,IP_4432330,official test,patient_id=IP_4432330,another image from same entity
+ISIC_0023358,,IP_4432330,official test,patient_id=IP_4432330,eligible
+ISIC_0023364,,IP_6965066,official test,patient_id=IP_6965066,known train/validation entity
+ISIC_0023366,,IP_6965066,official test,patient_id=IP_6965066,known train/validation entity
+ISIC_0023379,,IP_5474502,official test,patient_id=IP_5474502,eligible
+ISIC_0023380,,IP_0876698,official test,patient_id=IP_0876698,eligible
+ISIC_0023381,,IP_0876698,official test,patient_id=IP_0876698,another image from same entity
+ISIC_0023393,,IP_6223259,official test,patient_id=IP_6223259,eligible
+ISIC_0023396,,IP_6008985,official test,patient_id=IP_6008985,eligible
+ISIC_0023431,,IP_0516159,official test,patient_id=IP_0516159,eligible
+ISIC_0023449,,IP_6050010,official test,patient_id=IP_6050010,eligible
+ISIC_0023468,,IP_6050010,official test,patient_id=IP_6050010,another image from same entity
+ISIC_0023470,,IP_3108302,official test,patient_id=IP_3108302,eligible
+ISIC_0023472,,IP_3108302,official test,patient_id=IP_3108302,another image from same entity
+ISIC_0023474,,IP_8934212,official test,patient_id=IP_8934212,eligible
+ISIC_0023481,,IP_5859410,official test,patient_id=IP_5859410,eligible
+ISIC_0023482,,IP_4465811,official test,patient_id=IP_4465811,another image from same entity
+ISIC_0023483,,IP_4465811,official test,patient_id=IP_4465811,eligible
+ISIC_0023498,,IP_6223259,official test,patient_id=IP_6223259,another image from same entity
+ISIC_0023506,,IP_6476463,official test,patient_id=IP_6476463,known train/validation entity
+ISIC_0023522,,IP_6076079,official test,patient_id=IP_6076079,eligible
+ISIC_0023543,,IP_9253100,official test,patient_id=IP_9253100,eligible
+ISIC_0023553,,IP_8902630,official test,patient_id=IP_8902630,eligible
+ISIC_0023557,,IP_4970904,official test,patient_id=IP_4970904,eligible
+ISIC_0023575,,IP_4065148,official test,patient_id=IP_4065148,eligible
+ISIC_0023620,,IP_9310872,official test,patient_id=IP_9310872,eligible
+ISIC_0023625,,IP_4466641,official test,patient_id=IP_4466641,known train/validation entity
+ISIC_0023646,,IP_4057359,official test,patient_id=IP_4057359,eligible
+ISIC_0023658,,IP_1330094,official test,patient_id=IP_1330094,eligible
+ISIC_0023676,,IP_2605994,official test,patient_id=IP_2605994,known train/validation entity
+ISIC_0023694,,IP_5892732,official test,patient_id=IP_5892732,eligible
+ISIC_0023696,,IP_3500677,official test,patient_id=IP_3500677,eligible
+ISIC_0023715,,IP_5647976,official test,patient_id=IP_5647976,eligible
+ISIC_0023721,,IP_4828422,official test,patient_id=IP_4828422,eligible
+ISIC_0023747,,IP_1315290,official test,patient_id=IP_1315290,known train/validation entity
+ISIC_0023752,,IP_9939202,official test,patient_id=IP_9939202,eligible
+ISIC_0023761,,IP_2775410,official test,patient_id=IP_2775410,eligible
+ISIC_0023762,,IP_5339762,official test,patient_id=IP_5339762,eligible
+ISIC_0023765,,IP_1455885,official test,patient_id=IP_1455885,eligible
+ISIC_0023772,,IP_6743235,official test,patient_id=IP_6743235,eligible
+ISIC_0023779,,IP_2775410,official test,patient_id=IP_2775410,another image from same entity
+ISIC_0023783,,IP_1837907,official test,patient_id=IP_1837907,eligible
+ISIC_0023784,,IP_1837907,official test,patient_id=IP_1837907,another image from same entity
+ISIC_0023793,,IP_0571525,official test,patient_id=IP_0571525,eligible
+ISIC_0023804,,IP_0258693,official test,patient_id=IP_0258693,eligible
+ISIC_0023812,,IP_7432854,official test,patient_id=IP_7432854,eligible
+ISIC_0023813,,IP_7432854,official test,patient_id=IP_7432854,another image from same entity
+ISIC_0023821,,IP_1922779,official test,patient_id=IP_1922779,eligible
+ISIC_0023832,,IP_1922779,official test,patient_id=IP_1922779,another image from same entity
+ISIC_0023836,,IP_6586859,official test,patient_id=IP_6586859,eligible
+ISIC_0023854,,IP_9654841,official test,patient_id=IP_9654841,eligible
+ISIC_0023881,,IP_0416681,official test,patient_id=IP_0416681,eligible
+ISIC_0023885,,IP_0416681,official test,patient_id=IP_0416681,another image from same entity
+ISIC_0023901,,IP_4577858,official test,patient_id=IP_4577858,known train/validation entity
+ISIC_0023911,,IP_7703035,official test,patient_id=IP_7703035,another image from same entity
+ISIC_0023912,,IP_7703035,official test,patient_id=IP_7703035,eligible
+ISIC_0023916,,IP_3241501,official test,patient_id=IP_3241501,eligible
+ISIC_0023920,,IP_6338367,official test,patient_id=IP_6338367,known train/validation entity
+ISIC_0023933,,IP_1884713,official test,patient_id=IP_1884713,eligible
+ISIC_0023940,,IP_5854393,official test,patient_id=IP_5854393,eligible
+ISIC_0023948,,IP_2405643,official test,patient_id=IP_2405643,eligible
+ISIC_0024005,,IP_2736185,official test,patient_id=IP_2736185,eligible
+ISIC_0024032,,IP_5211117,official test,patient_id=IP_5211117,eligible
+ISIC_0024043,,IP_6772598,official test,patient_id=IP_6772598,eligible
+ISIC_0024054,,IP_3887592,official test,patient_id=IP_3887592,eligible
+ISIC_0024095,,IP_3752877,official test,patient_id=IP_3752877,eligible
+ISIC_0024100,,IP_9051528,official test,patient_id=IP_9051528,eligible
+ISIC_0024104,,IP_9051528,official test,patient_id=IP_9051528,another image from same entity
+ISIC_0024105,,IP_6319594,official test,patient_id=IP_6319594,another image from same entity
+ISIC_0024106,,IP_6319594,official test,patient_id=IP_6319594,eligible
+ISIC_0024130,,IP_7015345,official test,patient_id=IP_7015345,eligible
+ISIC_0024137,,IP_4121619,official test,patient_id=IP_4121619,known train/validation entity
+ISIC_0024139,,IP_1881052,official test,patient_id=IP_1881052,eligible
+ISIC_0024156,,IP_4944834,official test,patient_id=IP_4944834,another image from same entity
+ISIC_0024157,,IP_4944834,official test,patient_id=IP_4944834,eligible
+ISIC_0024188,,IP_3481271,official test,patient_id=IP_3481271,eligible
+ISIC_0024191,,IP_1860015,official test,patient_id=IP_1860015,eligible
+ISIC_0036066,,IP_2447886,official test,patient_id=IP_2447886,eligible
+ISIC_0036067,,IP_7038586,official test,patient_id=IP_7038586,eligible
+ISIC_0036070,,IP_5943999,official test,patient_id=IP_5943999,eligible
+ISIC_0036075,,IP_7307528,official test,patient_id=IP_7307528,eligible
+ISIC_0036076,,IP_3083324,official test,patient_id=IP_3083324,eligible
+ISIC_0036078,,IP_7080698,official test,patient_id=IP_7080698,eligible
+ISIC_0036079,,IP_6887345,official test,patient_id=IP_6887345,eligible
+ISIC_0036080,,IP_0637819,official test,patient_id=IP_0637819,eligible
+ISIC_0036081,,IP_1169900,official test,patient_id=IP_1169900,eligible
+ISIC_0036083,,IP_2951128,official test,patient_id=IP_2951128,eligible
+ISIC_0036086,,IP_1901553,official test,patient_id=IP_1901553,eligible
+ISIC_0036087,,IP_7350763,official test,patient_id=IP_7350763,eligible
+ISIC_0036088,,IP_0561586,official test,patient_id=IP_0561586,eligible
+ISIC_0036089,,IP_3763675,official test,patient_id=IP_3763675,eligible
+ISIC_0036090,,IP_8704301,official test,patient_id=IP_8704301,eligible
+ISIC_0036091,,IP_1416303,official test,patient_id=IP_1416303,eligible
+ISIC_0036092,,IP_3790200,official test,patient_id=IP_3790200,eligible
+ISIC_0036093,,IP_7375041,official test,patient_id=IP_7375041,eligible
+ISIC_0036094,,IP_0775196,official test,patient_id=IP_0775196,eligible
+ISIC_0036095,,IP_3203498,official test,patient_id=IP_3203498,eligible
+ISIC_0036096,,IP_9225623,official test,patient_id=IP_9225623,eligible
+ISIC_0036097,,IP_7295691,official test,patient_id=IP_7295691,eligible
+ISIC_0036099,,IP_6517902,official test,patient_id=IP_6517902,eligible
+ISIC_0036100,,IP_8188700,official test,patient_id=IP_8188700,eligible
+ISIC_0036102,,IP_0439481,official test,patient_id=IP_0439481,eligible
+ISIC_0036103,,IP_2292460,official test,patient_id=IP_2292460,eligible
+ISIC_0036104,,IP_7038188,official test,patient_id=IP_7038188,eligible
+ISIC_0036105,,IP_0598935,official test,patient_id=IP_0598935,eligible
+ISIC_0036106,,IP_7908982,official test,patient_id=IP_7908982,eligible
+ISIC_0036107,,IP_0609334,official test,patient_id=IP_0609334,eligible
+ISIC_0036108,,IP_0097392,official test,patient_id=IP_0097392,eligible
+ISIC_0036109,,IP_0064655,official test,patient_id=IP_0064655,eligible
+ISIC_0036110,,IP_8176146,official test,patient_id=IP_8176146,eligible
+ISIC_0036111,,IP_6410607,official test,patient_id=IP_6410607,eligible
+ISIC_0036112,,IP_0967377,official test,patient_id=IP_0967377,eligible
+ISIC_0036113,,IP_5168191,official test,patient_id=IP_5168191,eligible
+ISIC_0036114,,IP_3285906,official test,patient_id=IP_3285906,eligible
+ISIC_0036115,,IP_2325019,official test,patient_id=IP_2325019,eligible
+ISIC_0036116,,IP_1979171,official test,patient_id=IP_1979171,eligible
+ISIC_0036117,,IP_4971663,official test,patient_id=IP_4971663,eligible
+ISIC_0036118,,IP_2822342,official test,patient_id=IP_2822342,eligible
+ISIC_0036119,,IP_2652606,official test,patient_id=IP_2652606,eligible
+ISIC_0036120,,IP_7057971,official test,patient_id=IP_7057971,eligible
+ISIC_0036122,,IP_1895424,official test,patient_id=IP_1895424,eligible
+ISIC_0036123,,IP_2561817,official test,patient_id=IP_2561817,eligible
+ISIC_0036124,,IP_3252533,official test,patient_id=IP_3252533,eligible
+ISIC_0036125,,IP_6415162,official test,patient_id=IP_6415162,eligible
+ISIC_0036126,,IP_9374084,official test,patient_id=IP_9374084,eligible
+ISIC_0036127,,IP_9614168,official test,patient_id=IP_9614168,eligible
+ISIC_0036128,,IP_8062830,official test,patient_id=IP_8062830,eligible
+ISIC_0036129,,IP_4176342,official test,patient_id=IP_4176342,eligible
+ISIC_0036130,,IP_3090037,official test,patient_id=IP_3090037,eligible
+ISIC_0036131,,IP_1230464,official test,patient_id=IP_1230464,eligible
+ISIC_0036132,,IP_8442042,official test,patient_id=IP_8442042,eligible
+ISIC_0036133,,IP_0649707,official test,patient_id=IP_0649707,eligible
+ISIC_0036134,,IP_5006230,official test,patient_id=IP_5006230,eligible
+ISIC_0036135,,IP_4135631,official test,patient_id=IP_4135631,eligible
+ISIC_0036136,,IP_9342276,official test,patient_id=IP_9342276,eligible
+ISIC_0036137,,IP_7388421,official test,patient_id=IP_7388421,eligible
+ISIC_0036138,,IP_2450239,official test,patient_id=IP_2450239,eligible
+ISIC_0036139,,IP_1133157,official test,patient_id=IP_1133157,eligible
+ISIC_0036140,,IP_5773935,official test,patient_id=IP_5773935,eligible
+ISIC_0036141,,IP_9362948,official test,patient_id=IP_9362948,eligible
+ISIC_0036142,,IP_1126084,official test,patient_id=IP_1126084,eligible
+ISIC_0036143,,IP_5099683,official test,patient_id=IP_5099683,eligible
+ISIC_0036144,,IP_5117779,official test,patient_id=IP_5117779,eligible
+ISIC_0036145,,IP_2623560,official test,patient_id=IP_2623560,eligible
+ISIC_0036146,,IP_2955010,official test,patient_id=IP_2955010,eligible
+ISIC_0036148,,IP_2502820,official test,patient_id=IP_2502820,eligible
+ISIC_0036149,,IP_3490796,official test,patient_id=IP_3490796,eligible
+ISIC_0036150,,IP_4228133,official test,patient_id=IP_4228133,eligible
+ISIC_0036151,,IP_8657315,official test,patient_id=IP_8657315,eligible
+ISIC_0036152,,IP_6552159,official test,patient_id=IP_6552159,eligible
+ISIC_0036153,,IP_5561754,official test,patient_id=IP_5561754,eligible
+ISIC_0036154,,IP_0397538,official test,patient_id=IP_0397538,eligible
+ISIC_0036155,,IP_3941494,official test,patient_id=IP_3941494,eligible
+ISIC_0036156,,IP_2108696,official test,patient_id=IP_2108696,eligible
+ISIC_0036157,,IP_7054583,official test,patient_id=IP_7054583,eligible
+ISIC_0036158,,IP_3498126,official test,patient_id=IP_3498126,eligible
+ISIC_0036159,,IP_7789120,official test,patient_id=IP_7789120,eligible
+ISIC_0036160,,IP_2422986,official test,patient_id=IP_2422986,eligible
+ISIC_0036162,,IP_2152009,official test,patient_id=IP_2152009,eligible
+ISIC_0036163,,IP_3631385,official test,patient_id=IP_3631385,eligible
+ISIC_0036164,,IP_0726630,official test,patient_id=IP_0726630,eligible
+ISIC_0036165,,IP_1360770,official test,patient_id=IP_1360770,eligible
+ISIC_0036166,,IP_2982069,official test,patient_id=IP_2982069,eligible
+ISIC_0036167,,IP_1463684,official test,patient_id=IP_1463684,eligible
+ISIC_0036168,,IP_4684937,official test,patient_id=IP_4684937,eligible
+ISIC_0036169,,IP_5108216,official test,patient_id=IP_5108216,eligible
+ISIC_0036170,,IP_5291594,official test,patient_id=IP_5291594,eligible
+ISIC_0036171,,IP_7137081,official test,patient_id=IP_7137081,eligible
+ISIC_0036172,,IP_1370454,official test,patient_id=IP_1370454,eligible
+ISIC_0036173,,IP_5945468,official test,patient_id=IP_5945468,eligible
+ISIC_0036175,,IP_6219567,official test,patient_id=IP_6219567,eligible
+ISIC_0036176,,IP_7173627,official test,patient_id=IP_7173627,eligible
+ISIC_0036177,,IP_7751032,official test,patient_id=IP_7751032,eligible
+ISIC_0036178,,IP_5657408,official test,patient_id=IP_5657408,eligible
+ISIC_0036179,,IP_3730917,official test,patient_id=IP_3730917,eligible
+ISIC_0036180,,IP_4080585,official test,patient_id=IP_4080585,eligible
+ISIC_0036181,,IP_7989958,official test,patient_id=IP_7989958,eligible
+ISIC_0036182,,IP_8271900,official test,patient_id=IP_8271900,eligible
+ISIC_0036183,,IP_1327806,official test,patient_id=IP_1327806,eligible
+ISIC_0036184,,IP_6995282,official test,patient_id=IP_6995282,eligible
+ISIC_0036185,,IP_8273635,official test,patient_id=IP_8273635,eligible
+ISIC_0036186,,IP_0657202,official test,patient_id=IP_0657202,eligible
+ISIC_0036187,,IP_4456542,official test,patient_id=IP_4456542,eligible
+ISIC_0036188,,IP_0344570,official test,patient_id=IP_0344570,eligible
+ISIC_0036189,,IP_2182671,official test,patient_id=IP_2182671,eligible
+ISIC_0036190,,IP_2465046,official test,patient_id=IP_2465046,eligible
+ISIC_0036191,,IP_2153829,official test,patient_id=IP_2153829,eligible
+ISIC_0036192,,IP_8541641,official test,patient_id=IP_8541641,eligible
+ISIC_0036193,,IP_6226801,official test,patient_id=IP_6226801,eligible
+ISIC_0036194,,IP_1123793,official test,patient_id=IP_1123793,eligible
+ISIC_0036195,,IP_2752515,official test,patient_id=IP_2752515,eligible
+ISIC_0036196,,IP_8106027,official test,patient_id=IP_8106027,eligible
+ISIC_0036197,,IP_5836715,official test,patient_id=IP_5836715,eligible
+ISIC_0036198,,IP_5001095,official test,patient_id=IP_5001095,eligible
+ISIC_0036199,,IP_6751883,official test,patient_id=IP_6751883,eligible
+ISIC_0036200,,IP_0956450,official test,patient_id=IP_0956450,eligible
+ISIC_0036201,,IP_4059908,official test,patient_id=IP_4059908,eligible
+ISIC_0036202,,IP_9965814,official test,patient_id=IP_9965814,eligible
+ISIC_0036203,,IP_5004832,official test,patient_id=IP_5004832,eligible
+ISIC_0036204,,IP_3022645,official test,patient_id=IP_3022645,eligible
+ISIC_0036205,,IP_3879429,official test,patient_id=IP_3879429,eligible
+ISIC_0036207,,IP_0910992,official test,patient_id=IP_0910992,eligible
+ISIC_0036208,,IP_3544955,official test,patient_id=IP_3544955,eligible
+ISIC_0036209,,IP_5761254,official test,patient_id=IP_5761254,eligible
+ISIC_0036211,,IP_8131823,official test,patient_id=IP_8131823,eligible
+ISIC_0036212,,IP_4916702,official test,patient_id=IP_4916702,eligible
+ISIC_0036213,,IP_9808379,official test,patient_id=IP_9808379,eligible
+ISIC_0036214,,IP_1117628,official test,patient_id=IP_1117628,eligible
+ISIC_0036215,,IP_2431096,official test,patient_id=IP_2431096,eligible
+ISIC_0036216,,IP_1968938,official test,patient_id=IP_1968938,eligible
+ISIC_0036217,,IP_8922472,official test,patient_id=IP_8922472,eligible
+ISIC_0036218,,IP_3037603,official test,patient_id=IP_3037603,eligible
+ISIC_0036219,,IP_6839842,official test,patient_id=IP_6839842,eligible
+ISIC_0036220,,IP_1735180,official test,patient_id=IP_1735180,eligible
+ISIC_0036221,,IP_6971879,official test,patient_id=IP_6971879,eligible
+ISIC_0036222,,IP_3553533,official test,patient_id=IP_3553533,eligible
+ISIC_0036223,,IP_3993295,official test,patient_id=IP_3993295,eligible
+ISIC_0036224,,IP_4429011,official test,patient_id=IP_4429011,eligible
+ISIC_0036225,,IP_3072292,official test,patient_id=IP_3072292,eligible
+ISIC_0036226,,IP_7656454,official test,patient_id=IP_7656454,eligible
+ISIC_0036227,,IP_0438915,official test,patient_id=IP_0438915,eligible
+ISIC_0036228,,IP_3198420,official test,patient_id=IP_3198420,eligible
+ISIC_0036229,,IP_2933062,official test,patient_id=IP_2933062,eligible
+ISIC_0036230,,IP_7473018,official test,patient_id=IP_7473018,eligible
+ISIC_0036231,,IP_6096266,official test,patient_id=IP_6096266,eligible
+ISIC_0036232,,IP_2118190,official test,patient_id=IP_2118190,eligible
+ISIC_0036233,,IP_1041079,official test,patient_id=IP_1041079,eligible
+ISIC_0036234,,IP_6202494,official test,patient_id=IP_6202494,eligible
+ISIC_0036235,,IP_1685029,official test,patient_id=IP_1685029,eligible
+ISIC_0036238,,IP_6755892,official test,patient_id=IP_6755892,eligible
+ISIC_0036239,,IP_2786738,official test,patient_id=IP_2786738,eligible
+ISIC_0036241,,IP_1818014,official test,patient_id=IP_1818014,eligible
+ISIC_0036242,,IP_4757951,official test,patient_id=IP_4757951,eligible
+ISIC_0036243,,IP_4974196,official test,patient_id=IP_4974196,eligible
+ISIC_0036248,,IP_6147519,official test,patient_id=IP_6147519,eligible
+ISIC_0036249,,IP_5044616,official test,patient_id=IP_5044616,eligible
+ISIC_0036250,,IP_5309756,official test,patient_id=IP_5309756,eligible
+ISIC_0036251,,IP_2850823,official test,patient_id=IP_2850823,eligible
+ISIC_0036252,,IP_3053779,official test,patient_id=IP_3053779,eligible
+ISIC_0036253,,IP_9358563,official test,patient_id=IP_9358563,eligible
+ISIC_0036254,,IP_3460428,official test,patient_id=IP_3460428,eligible
+ISIC_0036255,,IP_2304027,official test,patient_id=IP_2304027,eligible
+ISIC_0036256,,IP_9152221,official test,patient_id=IP_9152221,eligible
+ISIC_0036257,,IP_1442053,official test,patient_id=IP_1442053,eligible
+ISIC_0036258,,IP_3876430,official test,patient_id=IP_3876430,eligible
+ISIC_0036259,,IP_6704413,official test,patient_id=IP_6704413,eligible
+ISIC_0036260,,IP_8522490,official test,patient_id=IP_8522490,eligible
+ISIC_0036261,,IP_4252015,official test,patient_id=IP_4252015,eligible
+ISIC_0036262,,IP_2586636,official test,patient_id=IP_2586636,eligible
+ISIC_0036263,,IP_8597301,official test,patient_id=IP_8597301,eligible
+ISIC_0036264,,IP_4845025,official test,patient_id=IP_4845025,eligible
+ISIC_0036265,,IP_3665168,official test,patient_id=IP_3665168,eligible
+ISIC_0036266,,IP_3166926,official test,patient_id=IP_3166926,eligible
+ISIC_0036267,,IP_3723006,official test,patient_id=IP_3723006,eligible
+ISIC_0036268,,IP_7173197,official test,patient_id=IP_7173197,eligible
+ISIC_0036269,,IP_5234818,official test,patient_id=IP_5234818,eligible
+ISIC_0036270,,IP_9195846,official test,patient_id=IP_9195846,eligible
+ISIC_0036273,,IP_3743558,official test,patient_id=IP_3743558,eligible
+ISIC_0036274,,IP_9885617,official test,patient_id=IP_9885617,eligible
+ISIC_0036275,,IP_0567857,official test,patient_id=IP_0567857,eligible
+ISIC_0036276,,IP_9610322,official test,patient_id=IP_9610322,eligible
+ISIC_0036277,,IP_6179950,official test,patient_id=IP_6179950,eligible
+ISIC_0036278,,IP_7745775,official test,patient_id=IP_7745775,eligible
+ISIC_0036279,,IP_9619216,official test,patient_id=IP_9619216,eligible
+ISIC_0036280,,IP_0826237,official test,patient_id=IP_0826237,eligible
+ISIC_0036282,,IP_2322724,official test,patient_id=IP_2322724,eligible
+ISIC_0036284,,IP_1017178,official test,patient_id=IP_1017178,eligible
+ISIC_0036285,,IP_9179724,official test,patient_id=IP_9179724,eligible
+ISIC_0036286,,IP_1403027,official test,patient_id=IP_1403027,eligible
+ISIC_0036287,,IP_4718694,official test,patient_id=IP_4718694,eligible
+ISIC_0036288,,IP_0289884,official test,patient_id=IP_0289884,eligible
+ISIC_0036289,,IP_4027633,official test,patient_id=IP_4027633,eligible
+ISIC_0036290,,IP_0015407,official test,patient_id=IP_0015407,eligible
+ISIC_0036292,,IP_6408580,official test,patient_id=IP_6408580,eligible
+ISIC_0036293,,IP_0176357,official test,patient_id=IP_0176357,eligible
+ISIC_0036294,,IP_2769734,official test,patient_id=IP_2769734,eligible
+ISIC_0036295,,IP_3209420,official test,patient_id=IP_3209420,eligible
+ISIC_0036296,,IP_4833589,official test,patient_id=IP_4833589,eligible
+ISIC_0036297,,IP_0920684,official test,patient_id=IP_0920684,eligible
+ISIC_0036298,,IP_6299735,official test,patient_id=IP_6299735,eligible
+ISIC_0036300,,IP_3410984,official test,patient_id=IP_3410984,eligible
+ISIC_0036301,,IP_4715621,official test,patient_id=IP_4715621,eligible
+ISIC_0036302,,IP_0841266,official test,patient_id=IP_0841266,eligible
+ISIC_0036303,,IP_6938600,official test,patient_id=IP_6938600,eligible
+ISIC_0036304,,IP_2014854,official test,patient_id=IP_2014854,eligible
+ISIC_0036305,,IP_3279295,official test,patient_id=IP_3279295,eligible
+ISIC_0036307,,IP_6262170,official test,patient_id=IP_6262170,eligible
+ISIC_0036308,,IP_5350156,official test,patient_id=IP_5350156,eligible
+ISIC_0036309,,IP_1596919,official test,patient_id=IP_1596919,eligible
+ISIC_0036310,,IP_7437760,official test,patient_id=IP_7437760,eligible
+ISIC_0036311,,IP_9562999,official test,patient_id=IP_9562999,eligible
+ISIC_0036312,,IP_0667415,official test,patient_id=IP_0667415,eligible
+ISIC_0036313,,IP_8885918,official test,patient_id=IP_8885918,eligible
+ISIC_0036315,,IP_4903044,official test,patient_id=IP_4903044,eligible
+ISIC_0036317,,IP_2606311,official test,patient_id=IP_2606311,eligible
+ISIC_0036318,,IP_6890315,official test,patient_id=IP_6890315,eligible
+ISIC_0036319,,IP_5718919,official test,patient_id=IP_5718919,eligible
+ISIC_0036322,,IP_5741449,official test,patient_id=IP_5741449,eligible
+ISIC_0036323,,IP_4301060,official test,patient_id=IP_4301060,eligible
+ISIC_0036325,,IP_5386721,official test,patient_id=IP_5386721,eligible
+ISIC_0036326,,IP_7292743,official test,patient_id=IP_7292743,eligible
+ISIC_0036327,,IP_4797584,official test,patient_id=IP_4797584,eligible
+ISIC_0036329,,IP_4411749,official test,patient_id=IP_4411749,eligible
+ISIC_0036331,,IP_6574174,official test,patient_id=IP_6574174,eligible
+ISIC_0036332,,IP_1290070,official test,patient_id=IP_1290070,eligible
+ISIC_0036335,,IP_2487995,official test,patient_id=IP_2487995,eligible
+ISIC_0036336,,IP_4317857,official test,patient_id=IP_4317857,eligible
+ISIC_0036337,,IP_0921167,official test,patient_id=IP_0921167,eligible
+ISIC_0036338,,IP_1451767,official test,patient_id=IP_1451767,eligible
+ISIC_0036340,,IP_2429377,official test,patient_id=IP_2429377,eligible
+ISIC_0036341,,IP_7046195,official test,patient_id=IP_7046195,eligible
+ISIC_0036342,,IP_5183856,official test,patient_id=IP_5183856,eligible
+ISIC_0036343,,IP_7257536,official test,patient_id=IP_7257536,eligible
+ISIC_0036344,,IP_9020192,official test,patient_id=IP_9020192,eligible
+ISIC_0036345,,IP_7566844,official test,patient_id=IP_7566844,eligible
+ISIC_0036346,,IP_2142017,official test,patient_id=IP_2142017,eligible
+ISIC_0036347,,IP_9320593,official test,patient_id=IP_9320593,eligible

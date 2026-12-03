@@ -1,0 +1,16 @@
+{
+  "dataset": "BraTS 2020 (target: Whole Tumor (WT))",
+  "model": "MONAI/brats_mri_segmentation (SegResNet)",
+  "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+  "processed": 83,
+  "in_brats2018_era": 0,
+  "strictly_post2018_unseen": 83,
+  "eligibility_rule": "Subjects with no BraTS_2018_subject_ID in name_mapping.csv",
+  "overlap_note": "The MONAI bundle targets BraTS 2018. All subjects mapped to a BraTS 2018 ID are excluded from unseen-only evaluation; the exact bundle training fold is not available.",
+  "unit": "3D MRI voxel volume",
+  "strict_state_dict": true,
+  "saved_probability_maps": true,
+  "saved_threshold_predictions": true,
+  "resumable_per_case_cache": true,
+  "device": "cpu"
+}

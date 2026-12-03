@@ -1,0 +1,23 @@
+{
+  "analysis": "Named-institution domain shift between PH2 and the Vienna-attributed ISIC 2018 test subset",
+  "sites": {
+    "PH2": "Dermatology Service, Hospital Pedro Hispano, Matosinhos, Portugal",
+    "ISIC": "Department of Dermatology, Medical University of Vienna (explicit attribution only)"
+  },
+  "isic_named_site_cases": 299,
+  "ph2_site_cases": 200,
+  "non_vienna_isic_attribution_labels_excluded": 701,
+  "anonymous_attribution_used_as_hospital": false,
+  "minimum_group_size": 40,
+  "domain_fit_fraction": 0.35,
+  "source_calibration_and_target_test_fraction": 0.65,
+  "repeats_per_direction": 200,
+  "alpha": 0.05,
+  "density_ratio_model": "StandardScaler + logistic regression on prediction-time features",
+  "density_ratio_clip": [
+    0.2,
+    5.0
+  ],
+  "weighted_crc_status": "Exploratory: estimated/clipped ratios are not exact known weights; no weighted-CRC guarantee is claimed.",
+  "split_quantiles": "Descriptive repeated-split variability; splits overlap and quantiles are not confidence intervals."
+}

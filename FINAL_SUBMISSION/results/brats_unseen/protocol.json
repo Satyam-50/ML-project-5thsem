@@ -1,0 +1,20 @@
+{
+  "temperature": 0.819642801066358,
+  "platt_slope": 1.2750645920801829,
+  "platt_size_effect": 0.019608673713841777,
+  "platt_intercept": 0.5321775369005134,
+  "seed": 1503,
+  "target": 0.05,
+  "panel": "3D volumetric holdout",
+  "tuning": 10,
+  "calibration": 36,
+  "test": 37,
+  "repeats": 1000,
+  "edges": [
+    0.012645721326164875,
+    0.0155165770609319
+  ],
+  "edge_source": "independent tuning cases",
+  "excluded": 0,
+  "support": "positive lesion volumes with background"
+}

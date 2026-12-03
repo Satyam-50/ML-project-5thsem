@@ -1,0 +1,23 @@
+{
+  "dataset": "PH2",
+  "source": "Mendonca et al., IEEE EMBC 2013, DOI 10.1109/EMBC.2013.6610779",
+  "cohort_institution": "Dermatology Service, Hospital Pedro Hispano, Matosinhos, Portugal",
+  "dataset_accession": "Zenodo 10.5281/zenodo.17498821; PH2.zip MD5 a37f6a83c777ca861f055fdf49757991",
+  "n_cases": 200,
+  "processed": 200,
+  "score_grid": [
+    512,
+    512
+  ],
+  "model": "mokshhere/skin-lesion-segformer-gate2, SegFormer-B2 / MiT-B2",
+  "model_revision": "19ca826598cb59a6ac5b18b6a5636ba9298851b5",
+  "model_training_data": "2,594 ISIC 2018 Task 1 training images (model card)",
+  "model_sha256": "d5a92fa31296a4f7c32e87cdf84683119d07dc64410253103bfa285aacb93f87",
+  "checkpoint_epoch": 21,
+  "checkpoint_type": "raw",
+  "initial_device": "cuda",
+  "device": "cuda",
+  "cuda_fallback_reason": null,
+  "resumable_cache": "D:\\cs1503-data\\predictions\\ph2\\maps",
+  "interpretation": "External-cohort evaluation; no model retraining or tuning on PH2."
+}

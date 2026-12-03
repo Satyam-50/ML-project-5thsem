@@ -1,0 +1,5 @@
+group,n_cal,threshold,corrected_risk,full_mask_fallback,target
+all,378,0.315,0.049862342700793476,False,0.05
+small,64,0.035,0.04902645256655522,False,0.05
+medium,174,0.335,0.049967761267467097,False,0.05
+large,140,0.245,0.04978136222438509,False,0.05
