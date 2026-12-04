@@ -109,9 +109,18 @@ For a source distribution $P$ and target $Q\ll P$, ideal covariate-shift weights
 \frac{\sum_{i=1}^{n}\widehat w_i\Risk_i(t)+w_{\max}}
 {\sum_{i=1}^{n}\widehat w_i+w_{\max}}\le\alpha.
 \]
-The exact weighted guarantee assumes correct known ratios and the corresponding weighted-exchangeability conditions; estimated and clipped ratios do not meet that premise. For $0\le L\le1$,
-$|\mathbb{E}_P[(\widehat w-w)L]|\le\mathbb{E}_P|\widehat w-w|$,
-but this study does not estimate a valid bound on the right-hand side. Weight clipping, domain-classifier diagnostics, and effective sample size are reported; weighted results are not presented as guaranteed.
+\paragraph{Likelihood-ratio error bound.}
+Condition on an independent domain-fitting sample. Let $v(x)=\mathrm{clip}(\widehat w(x),a,b)$, $Z=E_Pv>0$, and let $Q_v$ have covariate density $v/Z$ relative to $P$, with $Q_v(Y\mid X)=P(Y\mid X)$. Assume $Q(Y\mid X)=P(Y\mid X)$ and independent source calibration cases. Applying weighted CRC under $Q_v$ with the conservative test-weight bound $b$ gives $E_{D,P}[v(X)L_{D}(X,Y)]/Z\leq\alpha$. Normalization cancels in the displayed selection rule. For each fitted calibration sample $D$, bounded loss implies
+\[
+E_{D,Q}L_D\leq\alpha+\tfrac12 E_P|w-v/Z|
+\leq\alpha+E_P|w-v|.
+\]
+Indeed, the first term is total variation; also $|Z-1|\leq E_P|v-w|$ and $E_P|v/Z-v|=|1-Z|$. Thus, with $\epsilon=E_P|\widehat w-w|$,
+\[
+E_{D,Q}L_D\leq\min\{1,\alpha+\epsilon+
+E_P(a-w)_++E_P(w-b)_+\}.
+\]
+The clipping bound follows from the contraction of projection onto $[a,b]$. If only a $1-\delta$ probability error bound is available over independent domain fitting, the unconditional bound adds at most $\delta$. A target budget $\beta$ requires calibrating at $\alpha\leq\beta-\epsilon-\mathrm{clipping\ bias}$ when that quantity is positive. Conditional label shift adds a further $E_{Q_X}\mathrm{TV}(Q_{Y|X},P_{Y|X})$ term. Within-stratum statements require conditional density ratios and conditional errors, so marginal ratio accuracy does not certify every size group. No measured bound for these errors is available here; classifier AUC and effective sample size do not supply one. The recorded weighted experiments therefore remain exploratory.
 
 \subsection{Operating rules}
 We compare six rules: Fixed 0.5, Global CRC, Size-wise CRC, Temperature, Learn-then-Test (LTT), and per-image Platt. All use the same 201-value grid. CRC uses the finite correction above; LTT uses fixed-sequence Chernoff--Hoeffding tests \cite{angelopoulos2021ltt}. Platt slope and predicted-size effects are fitted on separate tuning cases. Temperature is fitted on tuning pixels and assessed with calibration diagnostics. For positive temperature scaling, the 0.5 mask is identical to Fixed 0.5, so equal hard-mask results are expected by construction. None of these post-hoc rules retrains a segmenter.
@@ -327,59 +336,38 @@ PH\textsuperscript{2} & 0.1121 & 0.0935 & 0.0356 & 0.0364\\
 \label{fig:ph2-reliability}
 \end{figure}
 
-\subsection{Fixed-holdout observations}
-On the fixed official ISIC test holdout (999 valid cases), Global and Size-wise CRC had 3.71\% and 1.80\% mean missed area. The PH\textsuperscript{2} fixed holdout contains 50 cases; observed missed area was 2.12\% for Global and 1.25\% for Size-wise CRC, versus 0.64\% for Fixed 0.5 and 0.07\% for LTT. These are finite-test observations, not estimates of guaranteed risks. BraTS fixed-holdout results and confidence intervals are provided in the CSV outputs; the exact checkpoint training fold remains unavailable.
-
+\subsection{Cost of calibration size and risk tolerance}
+We reuse cached predictions and the original fixed test roles. For each prediction-time size stratum, 100 seeded permutations generate nested calibration subsets of sizes 5, 10, 20, 40, 80, and 160 where available, plus the full available group. Targets are 0.025, 0.05, 0.10, and 0.20. This yields 14,800 evaluations and 148 aggregate settings across ISIC, PH\textsuperscript{2}, and BraTS WT/TC. These overlapping subsamples measure sensitivity within the recorded cohorts; the original independence limitations persist. Full CSVs include extra area divided by true lesion area, area ratio, background fraction, risk, and fallback frequency.
+For fixed calibration data, increasing $\alpha$ enlarges the feasible threshold set, reducing predicted area. The correction requires empirical risk at most $\alpha-(1-\alpha)/n_k$. If $n_k<1/\alpha-1$, every nonfallback candidate fails even at zero empirical risk. Larger samples relax this correction, but realized thresholds need not be monotone in $n_k$ because added cases alter the empirical loss. The model score distribution and foreground prevalence prevent an informative universal area-cost bound based only on $(\alpha,n_k)$.
 \begin{table}[t]
+\centering\footnotesize
+\caption{PH\textsuperscript{2} medium-proxy stratum. Mean cost and missed area across 100 overlapping subsamples.}
+\begin{tabular}{rrrr}\toprule
+$\alpha$ & $n_k$ & Background (\%) & Miss (\%)\\\midrule
+0.05 & 5 & 100.00 & 0.00 \\
+0.05 & 10 & 100.00 & 0.00 \\
+0.05 & 20 & 49.86 & 0.04 \\
+0.05 & 40 & 1.85 & 1.31 \\
+0.05 & 60 & 1.53 & 1.79 \\
+0.2 & 5 & 1.32 & 2.56 \\
+0.2 & 10 & 0.46 & 7.05 \\
+0.2 & 20 & 0.40 & 7.66 \\
+0.2 & 40 & 0.40 & 7.66 \\
+0.2 & 60 & 0.40 & 7.66 \\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[t]
 \centering
-\caption{Observed missed-area percentage on the fixed seeded test holdouts.}
-\label{tab:holdout}
-\footnotesize
-\begin{tabular}{lrrrr}
-\toprule
-Cohort ($n$) & Fixed & Global & Size-wise & LTT\\
-\midrule
-ISIC (999) & 5.175 & 3.708 & 1.801 & 0.000\\
-PH\textsuperscript{2} (50) & 0.638 & 2.115 & 1.253 & 0.072\\
-BraTS WT (37) & 10.206 & 1.246 & 0.000 & 0.000\\
-BraTS TC (37) & 7.926 & 0.261 & 0.000 & 0.000\\
-\bottomrule
-\end{tabular}
-\end{table}
-
-The holdout tradeoff is visible in the accompanying cost metrics. ISIC Size-wise CRC had 29.64\% extra-background fraction and area ratio 6.09, compared with 8.48\% and 1.19 for Global CRC; its lower observed missed area came with substantial mask expansion. PH\textsuperscript{2} Global and Size-wise CRC had 3.65\% and 8.04\% extra background. On BraTS, the size-wise and LTT zero-risk holdout results use full-mask fallback (100\% extra background; WT area ratio 159.0 and TC 582.6). Case-bootstrap intervals are included with the tables; they quantify sampling uncertainty within a fixed cohort and do not establish CRC validity under a different distribution.
+\includegraphics[width=\columnwidth]{../results/size_cost/size_cost.png}
+\caption{Extra-background cost versus calibration group count, for four risk tolerances. WT and TC are regions of one BraTS cohort.}
+\end{figure}
+PH\textsuperscript{2} replaces MSD Pancreas because checkpoint training membership and an independent labelled pancreas cohort could not be established. It is outside the original dataset options. Professor approval has not been established; this substitution remains a documented requirement deviation.
 
 \subsection{Cross-institution transfer}
 Across 200 overlapping splits per direction, Pedro Hispano-to-Vienna mean missed area was 5.35\% for Global CRC and 3.97\% for Size-wise CRC; extra-background fractions were 1.46\% and 13.13\%. Estimated weighted CRC reduced mean missed area to 0.76\% with 17.93\% extra background; estimated weighted Size-wise CRC gave 0.001\% risk with 99.59\% extra background. In the reverse direction, Global and Size-wise CRC gave 3.55\% and 2.92\% risk (2.83\% and 5.29\% extra background); estimated weighted CRC gave 2.27\% risk and 4.52\% extra background, while estimated weighted Size-wise CRC gave 0.12\% risk and 77.58\% extra background. The wide cost/risk tradeoff and estimated-ratio error preclude claiming a weighted guarantee.
 
 The fixed-threshold results were 2.17\% risk / 4.25\% extra background from Pedro Hispano to Vienna and 1.72\% / 5.74\% in the reverse direction. Mean in-sample domain-classifier AUCs were 0.767 and 0.764; mean effective-sample-size ratios were 0.695 and 0.739, and 11.6\%--11.7\% of source calibration weights were clipped. These diagnostics show distinguishable cohorts and a reduction in effective calibration size, but do not validate the density ratios: the AUC is in-sample, and no independent estimate of $\mathbb{E}_P|\widehat w-w|$ is available.
 
-\begin{table*}[t]
-\centering
-\caption{Cross-institution cross-cohort transfer: mean target missed area and extra-background fraction (\%), over 200 overlapping splits per direction.}
-\label{tab:shift-values}
-\footnotesize
-\setlength{\tabcolsep}{6pt}
-\begin{tabular}{p{0.58\textwidth}rr}
-\toprule
-Direction and method & Miss & Extra background\\
-\midrule
-\multicolumn{3}{l}{Pedro Hispano $\to$ Vienna}\\
-Fixed 0.5 & 2.168 & 4.250\\
-Global CRC & 5.350 & 1.458\\
-Size-wise CRC & 3.971 & 13.133\\
-Weighted CRC (estimated) & 0.757 & 17.933\\
-Weighted Size-wise CRC (estimated) & 0.001 & 99.594\\
-\midrule
-\multicolumn{3}{l}{Vienna $\to$ Pedro Hispano}\\
-Fixed 0.5 & 1.720 & 5.739\\
-Global CRC & 3.548 & 2.833\\
-Size-wise CRC & 2.921 & 5.292\\
-Weighted CRC (estimated) & 2.274 & 4.516\\
-Weighted Size-wise CRC (estimated) & 0.122 & 77.582\\
-\bottomrule
-\end{tabular}
-\end{table*}
+
 
 \begin{figure}[t]
 \centering
@@ -396,9 +384,9 @@ The cross-institution analysis has enough cases for repeated source-calibration 
 The main limitations are the finite PH\textsuperscript{2} overlap screen (which cannot rule out every transformed duplicate), the undisclosed BraTS checkpoint training fold, small sample sizes for some strata, model/dataset confounding in the institution comparison, and the absence of external clinical utility or reader studies. CRC adds no guarantee under distribution shift without its assumptions. The SegFormer-based dermoscopy experiments use a score map not clinically calibrated as a probability; the MRI model outputs are likewise treated only as scores.
 
 \section{Conclusion}
-We presented a post-hoc audit of six threshold-selection baselines on frozen lesion segmenters, with a finite-sample CRC proof and a within-stratum extension. Empirical results show that subgroup risk and extra-background cost must be reported together; small calibration groups can force full masks. Named-institution transfer was evaluated without treating anonymous labels as hospitals, while estimated-weight results were kept separate from exact guarantees. No method novelty is claimed, and all independence and checkpoint-provenance limits remain explicit.
+We presented a post-hoc audit of six threshold-selection baselines on frozen lesion segmenters, with a finite-sample CRC proof and a within-stratum extension. Empirical results show that subgroup risk and extra-background cost must be reported together; small calibration groups can force full masks. Named-institution transfer was evaluated without treating anonymous labels as hospitals, while estimated-weight results were kept separate from exact guarantees. The added ratio-error bound quantifies the assumptions needed to transfer risk control. The calibration-count sweep measures the resulting area cost, including unavoidable sparse-group fallbacks. PH\textsuperscript{2} substitution awaits academic acceptance. No method novelty is claimed.
 
-\clearpage
+
 \bibliographystyle{IEEEtran}
 \bibliography{references}
 \end{document}

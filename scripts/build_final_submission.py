@@ -172,6 +172,7 @@ def build() -> None:
     _copy_tree(ROOT / "tests", Path("tests"))
     _copy_notebooks()
     _copy_results()
+    _copy_tree(ROOT / "results" / "size_cost", Path("results") / "size_cost")
 
     final_pdf = ROOT / "paper" / "build" / "main.pdf"
     if final_pdf.is_file():

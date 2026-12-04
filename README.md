@@ -78,3 +78,13 @@ The local dashboard reuses frozen checkpoints, calibration records, and cached p
 ## Interpretation
 
 Global CRC offers a finite-sample marginal expected-risk guarantee only under exchangeability and bounded monotone loss. Size-wise CRC applies the argument within prediction-time-defined strata; small strata may trigger the full-mask fallback. Repeated random splits overlap and their quantiles are descriptive, not confidence intervals. The cross-institution weighted analysis estimates and clips density ratios, so it is exploratory and has no exact weighted-CRC guarantee.
+
+## Remaining requirement completion, 2026-12-04
+
+- Completed the weighted-CRC perturbation derivation in paper/main.tex. With independent weight fitting, covariate shift, bounded losses and clipped positive weights v, target risk is bounded by alpha + TV(Q,Q_v), hence by alpha + E_P|w-v|. Clipping adds lower/upper tail bias. Conditional label shift adds conditional total variation. These bounds require valid error budgets; none is measured for the existing hospital experiment.
+- Added results/size_cost with 14,800 cache-based evaluations, 148 aggregate settings and a 12-panel graph. Four risk tolerances and nested calibration subsets were evaluated with 100 overlapping subsamples and fixed final tests. No new inference or model training was performed.
+- scripts/analyze_size_cost.py reproduces the new analysis. Existing size-group definitions and cohort limitations are retained.
+- PH² is the replacement for MSD Pancreas because exact checkpoint training membership and an independent labelled pancreas cohort could not be verified. PH² falls outside the original PDF options. Professor approval is unknown and has not been assumed.
+- The dashboard Research results page includes the cost graph, downloadable table and weighted-error explanation.
+
+Viva clarification: increasing alpha relaxes the risk constraint and reduces mask area for a fixed calibration set. More calibration cases reduce the correction, but observed area need not decrease monotonically because new cases change empirical risk. If n_k < 1/alpha - 1, the corrected rule requires the full-mask fallback. Overlapping subsample ranges are descriptive and provide no independent-replicate confidence interval.

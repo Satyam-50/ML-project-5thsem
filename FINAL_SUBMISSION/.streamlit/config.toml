@@ -1,16 +1,36 @@
 [server]
 maxUploadSize = 1024
 
+[theme]
+base = "light"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#14B8A6", "#F59E0B", "#818CF8", "#F472B6"]
+
 [theme.light]
-primaryColor = "#1D70F5"
-backgroundColor = "#F8FAFC"
-secondaryBackgroundColor = "#EEF3F8"
-textColor = "#142033"
-font = "sans serif"
+primaryColor = "#087E8B"
+backgroundColor = "#F8FAFD"
+secondaryBackgroundColor = "#EAF0F8"
+textColor = "#172B4D"
+borderColor = "#CDD9E8"
+dataframeHeaderBackgroundColor = "#DFEAF6"
+chartCategoricalColors = ["#087E8B", "#C87912", "#6366C9", "#BB508B"]
+
+[theme.light.sidebar]
+backgroundColor = "#E7EEF8"
+secondaryBackgroundColor = "#F8FAFD"
 
 [theme.dark]
-primaryColor = "#67A5FF"
-backgroundColor = "#0B1220"
-secondaryBackgroundColor = "#121D2E"
-textColor = "#E6EDF7"
-font = "sans serif"
+primaryColor = "#2DD4BF"
+backgroundColor = "#0B1221"
+secondaryBackgroundColor = "#17243A"
+textColor = "#E8EFFA"
+borderColor = "#2B405B"
+dataframeHeaderBackgroundColor = "#1E3350"
+dataframeHeaderTextColor = "#DBEAFE"
+
+[theme.dark.sidebar]
+backgroundColor = "#101C30"
+secondaryBackgroundColor = "#1B2D47"

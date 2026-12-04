@@ -1,0 +1,12 @@
+{
+  "seed": 1503,
+  "repeats": 100,
+  "alphas": [
+    0.025,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "selection": "Nested subsets of existing calibration roles only; final test fixed; original proxy groups frozen",
+  "interpretation": "Overlapping subsamples; percentiles describe sensitivity, not independent confidence intervals. Existing cohort/provenance caveats apply."
+}
